@@ -24,19 +24,17 @@
     - Card: Info about that period
     - Card: Enter measurements
 
-## [When there is one measurement](https://invis.io/GBUJ3D6CV3E#/415705068_Rast_Bebe_-_Nakon_Druge_Godine)
+## [When there is at least one measurement](https://invis.io/GBUJ3D6CV3E#/415705068_Rast_Bebe_-_Nakon_Druge_Godine)
 
 - Card 1: Growth description for current period
-    - Article content is shown
-    - Article must have these tags/categories 🚨
+    - Hard coded text is shown, localized (not from CMS)
 - Card 2: Chart - Weight for height
-    - When at least one measurement is entered
-    - Grey area
-        - Column P3 for lower line
-        - Column P97 for upper line
+    - Column P3 for lower line
+    - Column P97 for upper line
 - Card 3: Interpretation for current "Weight for height"
-    - It will show one of X texts (hard coded, localized)
-    - Logic 🚨
+    - It will show one of X texts (hard coded not from CMS, localized)
+    - "More about growth" link
+        - Opens listing of articles from growth category
 - Card 4: Chart - Height for age
 - Card 5: Interpretation for current "Height for age"
 - Card 6: Last measurement data
