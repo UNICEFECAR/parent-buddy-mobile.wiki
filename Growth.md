@@ -17,9 +17,26 @@
 - User has already entered child gender/name during onboarding
 - Until user enters baby birth data, [notify him to enter it](https://invis.io/GBUJ3D6CV3E#/390238732_Home_Stranica_-_Prvi_Bebini_Podaci) on the home screen
 
-## [Screen: Initial, user has not entered any growth measurement](https://invis.io/GBUJ3D6CV3E#/420169349_Rast_Bebe_-_Pocetno_Stanje)
+## [User has not entered any growth measurement](https://invis.io/GBUJ3D6CV3E#/420169349_Rast_Bebe_-_Pocetno_Stanje)
 
 - [If date birth is NOT entered](https://invis.io/GBUJ3D6CV3E#/390238732_Home_Stranica_-_Prvi_Bebini_Podaci), show same notification as on home screen to enter it
 - [If date birth is entered / no measurements](https://invis.io/GBUJ3D6CV3E#/420169349_Rast_Bebe_-_Pocetno_Stanje)
     - Card: Info about that period
     - Card: Enter measurements
+
+## [When there is one measurement](https://invis.io/GBUJ3D6CV3E#/415705068_Rast_Bebe_-_Nakon_Druge_Godine)
+
+- Card 1: Growth description for current period
+    - Article content is shown
+    - Article must have these tags/categories 🚨
+- Card 2: Chart - Weight for height
+    - When at least one measurement is entered
+    - Grey area
+        - Column P3 for lower line
+        - Column P97 for upper line
+- Card 3: Interpretation for current "Weight for height"
+    - It will show one of X texts (hard coded, localized)
+    - Logic 🚨
+- Card 4: Chart - Height for age
+- Card 5: Interpretation for current "Height for age"
+- Card 6: Last measurement data
