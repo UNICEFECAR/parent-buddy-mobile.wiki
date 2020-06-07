@@ -12,6 +12,7 @@
 
 - [Mockups](https://invis.io/GBUJ3D6CV3E#/390239334_Navigacija_-_Rast_Bebe)
 - [Feature file](https://github.com/byteout/halo-beba/blob/master/mobile/features/child-growth.feature)
+- [Texts](https://github.com/byteout/halo-beba/tree/master/mobile/assets/growth)
 - [Growth chart data](https://docs.google.com/spreadsheets/d/1y5BX-e_wi4--daURWwYFIBNsIqiDre9ZESgwpnlB-J0/edit#gid=0)
     - Grey / orange data is created from this data
 
