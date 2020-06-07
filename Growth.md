@@ -6,6 +6,7 @@
     - Hard coded, not in CMS, localized
 - Texts that should be shown bellow height/age chart, and logic how they should be shown
     - Hard coded, not in CMS, localized
+- Explanation how to link related articles from interpretation cards
 
 ## Resources
 
