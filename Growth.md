@@ -3,13 +3,21 @@
 - Introductory texts and logic when they are shown
 - Texts that should be shown bellow weight/height chart, and logic how they should be shown
 - Texts that should be shown bellow height/age chart, and logic how they should be shown
+- Aleksandra sent examples? not final texts? 
+    - Search email for "SCENARIOS and the CONTENT related to GROWTH CHARTS"
 
 ## Resources
 
 - [Mockups](https://invis.io/GBUJ3D6CV3E#/390239334_Navigacija_-_Rast_Bebe)
 - [Feature file](https://github.com/byteout/halo-beba/blob/master/mobile/features/child-growth.feature)
+- [Growth chart data](https://docs.google.com/spreadsheets/d/1y5BX-e_wi4--daURWwYFIBNsIqiDre9ZESgwpnlB-J0/edit#gid=0)
 
 ## Home screen notifications
 
 - User has already entered child gender/name during onboarding
-- Until user enters baby birth data, [notify him to enter it](https://invis.io/GBUJ3D6CV3E#/390238732_Home_Stranica_-_Prvi_Bebini_Podaci)
+- Until user enters baby birth data, [notify him to enter it](https://invis.io/GBUJ3D6CV3E#/390238732_Home_Stranica_-_Prvi_Bebini_Podaci) on the home screen
+
+## [Screen: Initial, user has not entered any growth measurement](https://invis.io/GBUJ3D6CV3E#/420169349_Rast_Bebe_-_Pocetno_Stanje)
+
+- [If date birth is NOT entered](https://invis.io/GBUJ3D6CV3E#/390238732_Home_Stranica_-_Prvi_Bebini_Podaci), show same notification as on home screen to enter it
+- 
