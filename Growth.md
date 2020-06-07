@@ -1,10 +1,11 @@
 ## 🚨 Assets we need 🚨
 
-- Introductory texts and logic when they are shown
+- Introductory texts and logic when they are shown.
+    - Hard coded, not in CMS, localized
 - Texts that should be shown bellow weight/height chart, and logic how they should be shown
+    - Hard coded, not in CMS, localized
 - Texts that should be shown bellow height/age chart, and logic how they should be shown
-- Aleksandra sent examples? not final texts? 
-    - Search email for "SCENARIOS and the CONTENT related to GROWTH CHARTS"
+    - Hard coded, not in CMS, localized
 
 ## Resources
 
