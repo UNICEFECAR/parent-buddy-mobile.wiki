@@ -1,0 +1,1 @@
+https://docs.google.com/document/u/0/d/1GVfcP_W9fqwS_GhRuY-_pX8Di3j19UcSw0AJJImwWN0/mobilebasic
