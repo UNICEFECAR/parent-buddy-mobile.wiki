@@ -1,3 +1,7 @@
+## HOME SCREEN MESSAGES
+
+- [Homescreen messages](https://github.com/byteout/halo-beba/wiki/Homescreen-messages)
+
 ## ARTICLES
 
 - [Homescreen](https://github.com/byteout/halo-beba/wiki/Homescreen-articles)
