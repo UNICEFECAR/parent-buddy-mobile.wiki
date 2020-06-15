@@ -1,4 +1,5 @@
 - [Home](https://github.com/byteout/halo-beba/wiki)
+- [Home screen messages](https://github.com/byteout/halo-beba/wiki/Homescreen-messages)
 - Articles
     - [Homescreen](https://github.com/byteout/halo-beba/wiki/Homescreen-articles)
 - Development diary
