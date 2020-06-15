@@ -35,12 +35,10 @@
 - Card 1: Growth description for current period
     - Hard coded text is shown, localized (not from CMS)
 - Card 2: Chart - Weight for height
-    - Column P3 for lower line
-    - Column P97 for upper line
 - Card 3: Interpretation for current "Weight for height"
     - It will show one of X texts (hard coded not from CMS, localized)
-    - "More about growth" link
-        - Opens listing of articles from growth category
+    - "Vise o rastu deteta" open article screen
+        - ID of article is hard coded
 - Card 4: Chart - Height for age
 - Card 5: Interpretation for current "Height for age"
 - Card 6: Last measurement data
