@@ -39,7 +39,7 @@
     - By clicking the arrow, milestone content is shown, as shown [here](https://invis.io/GBUJ3D6CV3E#/397935206_Upitnik_O_Razvoju_Deteta_-_Pitanja_Prenes-ena_Iz_Prethodnog_Meseca)
         - Milestone content is HTML returned by CMS as body text field in milestone entity
         - Read more is list of related articles. When clicked regular Article screen is opened
-    - We recommended not to split checkboxes into two groups 🚨🚨🚨
+    - What happen to milestone which are not checked? 
 - Footer text
     - That is the warning text at the bottom of the screen
     - Texts will be give in column F of this document 
