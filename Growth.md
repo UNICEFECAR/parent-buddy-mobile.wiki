@@ -7,7 +7,7 @@
     - Grey / orange data is created from this data
 - [Feature file](https://github.com/byteout/halo-beba/blob/master/mobile/features/child-growth.feature)
 
-## Home screen notifications
+## Home screen messages
 
 - User has already entered child gender/name during onboarding
 - Until user enters baby birth data, [notify him to enter it](https://invis.io/GBUJ3D6CV3E#/390238732_Home_Stranica_-_Prvi_Bebini_Podaci) on the home screen
