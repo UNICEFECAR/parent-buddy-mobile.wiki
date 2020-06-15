@@ -42,5 +42,6 @@
     - We recommended not to split checkboxes into two groups 🚨🚨🚨
 - Footer text
     - That is the warning text at the bottom of the screen
-    - Where are those texts? 🚨🚨🚨
+    - Texts will be give in column F of this document 
+(https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit#gid=1372613002)
         - Are they always the same for one language?
