@@ -40,7 +40,7 @@
         - All other columns are irrelevant for mobile app
     - Texts are hard coded and localized (should not be entered in CMS)
     - "Vise o rastu deteta" open article screen
-        - ID of article is hard coded
+        - ID of article is hard coded. Its taken from column D
 - Card 4: Chart - Height for age
     - Chart data is taken from [here](https://docs.google.com/spreadsheets/d/1y5BX-e_wi4--daURWwYFIBNsIqiDre9ZESgwpnlB-J0/edit#gid=186025346)
     - Data is different for child gender and age
