@@ -34,7 +34,7 @@
     - Chart given [here](https://docs.google.com/spreadsheets/d/1y5BX-e_wi4--daURWwYFIBNsIqiDre9ZESgwpnlB-J0/edit#gid=1960408362) is not what we discussed. We said there is one area, not two 🚨🚨🚨
 - Card 3: Interpretation for current "Weight for height"
     - Texts are taken from [here](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit#gid=1372613002)
-    - Texts are hard coded and localized
+    - Texts are hard coded and localized (should not be entered in CMS)
     - "Vise o rastu deteta" open article screen
         - ID of article is hard coded
 - Card 4: Chart - Height for age
