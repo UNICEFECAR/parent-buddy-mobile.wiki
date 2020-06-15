@@ -1,1 +1,1 @@
-- [Revised specification](https://github.com/byteout/halo-beba/wiki/Revised-specification)
+- [Home](https://github.com/byteout/halo-beba/wiki)
