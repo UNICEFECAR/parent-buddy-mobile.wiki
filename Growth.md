@@ -34,7 +34,6 @@
     - Chart given [here](https://docs.google.com/spreadsheets/d/1y5BX-e_wi4--daURWwYFIBNsIqiDre9ZESgwpnlB-J0/edit#gid=1960408362) is not what we discussed. We said there is one area, not two, need clarifications 🚨🚨🚨
 - Card 3: Interpretation for current "Weight for height"
     - Texts are taken from [here](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit#gid=1372613002)
-        - Data is not given in the format thats used in mobile app, need clarifications 🚨🚨🚨
         - Column A contains data range for which message is shown. How can this be used on both charts? 🚨🚨🚨
         - Column E contains text to show
         - Column F contains child age that should be taken into account
