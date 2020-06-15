@@ -23,6 +23,20 @@
 - Everything is the same as "Birthday is not entered" except...
 - Show button "Popunite upitnik" for all cards that are for appropriate period for current child age
 
+## Edit period screen
+
+- [Mockup](https://invis.io/GBUJ3D6CV3E#/397935209_Upitnik_O_Razvoju_Deteta)
+- Milestones come from CMS
+    - They are tagged by age
+- Header title has text and date
+    - title is hardcoded
+    - we are not sure what date is? 🚨🚨🚨
+- Screen title is the same as on period card on previous screen (it's taken from [here](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit#gid=0))
+- Subtitle is always same for all periods
+    - "Sposobnosti i veštine iz ovog perioda koje dete treba da osvoji:"
+- Rows with checkboxes
+    - 
+
 
 ## OLD 🚨🚨🚨
 https://docs.google.com/document/d/1GVfcP_W9fqwS_GhRuY-_pX8Di3j19UcSw0AJJImwWN0/edit
