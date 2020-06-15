@@ -1,3 +1,5 @@
+
+## OLD 🚨🚨🚨
 https://docs.google.com/document/d/1GVfcP_W9fqwS_GhRuY-_pX8Di3j19UcSw0AJJImwWN0/edit
 
 - Pravi se jedan hardkodovan clanak za "Vise o ovom razvojnom periodu", koji ce se rucno povezivati sa drugim clancima. Unicef treba da javi koje jos kategorije i tagove se prikazuju pored hardkodovanog clanka
