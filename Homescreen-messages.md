@@ -1,1 +1,6 @@
-sdsd
+- We will create new entity type in CMS (Home screen messages)
+- It will have these fields
+    - title
+- These messages are shown each day
+- When user opens the app first time, first message that was added in CMS is shown
+- Next time user opens the app, next message that was entered in CMS is shown
