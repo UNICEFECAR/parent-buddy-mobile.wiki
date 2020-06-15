@@ -23,7 +23,9 @@
 
 - Looks like [this](https://invis.io/GBUJ3D6CV3E#/415705068_Rast_Bebe_-_Nakon_Druge_Godine) mockup
 - Card 1: Growth description for current period
-    - Hard coded text is shown, localized (not from CMS)
+    - Texts are taken from [here](https://docs.google.com/spreadsheets/d/18Hhd6XCvu7_8TDp4zqyZbMQNE-JY3S8uPY-A-ULA6Zg/edit#gid=0)
+    - Texts are hard coded and localized
+    - Which text is shown depends only on baby birth date
 - Card 2: Chart - Weight for height
 - Card 3: Interpretation for current "Weight for height"
     - It will show one of X texts (hard coded not from CMS, localized)
