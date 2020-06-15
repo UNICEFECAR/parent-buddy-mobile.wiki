@@ -1,13 +1,3 @@
-## 🚨 Assets we need 🚨
-
-- Introductory texts and logic when they are shown.
-    - Hard coded, not in CMS, localized
-- Texts that should be shown bellow weight/height chart, and logic how they should be shown
-    - Hard coded, not in CMS, localized
-- Texts that should be shown bellow height/age chart, and logic how they should be shown
-    - Hard coded, not in CMS, localized
-- Explanation how to link related articles from interpretation cards
-
 ## Resources
 
 - Growth mockup screens start from [here](https://invis.io/GBUJ3D6CV3E#/390239334_Navigacija_-_Rast_Bebe)
