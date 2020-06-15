@@ -22,9 +22,10 @@
 - User has already entered child gender/name during onboarding
 - Until user enters baby birth data, [notify him to enter it](https://invis.io/GBUJ3D6CV3E#/390238732_Home_Stranica_-_Prvi_Bebini_Podaci) on the home screen
 
-## [User has not entered any growth measurement](https://invis.io/GBUJ3D6CV3E#/420169349_Rast_Bebe_-_Pocetno_Stanje)
+## If user has not entered any growth measurement
 
-- [If date birth is NOT entered](https://invis.io/GBUJ3D6CV3E#/390238732_Home_Stranica_-_Prvi_Bebini_Podaci), show same notification as on home screen to enter it
+- Looks like [this](https://invis.io/GBUJ3D6CV3E#/420169349_Rast_Bebe_-_Pocetno_Stanje) mockup
+- If date birth is NOT entered, show same notification as on [home screen](https://invis.io/GBUJ3D6CV3E#/390238732_Home_Stranica_-_Prvi_Bebini_Podaci) to enter it
 - [If date birth is entered / no measurements](https://invis.io/GBUJ3D6CV3E#/420169349_Rast_Bebe_-_Pocetno_Stanje)
     - Card: Info about that period
     - Card: Enter measurements
