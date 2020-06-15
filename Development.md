@@ -19,6 +19,10 @@
 
 ## Main development screen: Birthday is entered
 
+- [Mockup](https://invis.io/GBUJ3D6CV3E#/397935205_Razvojne_Prekretnice_-_Prazno_Stanje_V2)
+- Everything is the same as "Birthday is not entered" except...
+- Show button "Popunite upitnik" for all cards that are for appropriate period for current child age
+
 
 ## OLD 🚨🚨🚨
 https://docs.google.com/document/d/1GVfcP_W9fqwS_GhRuY-_pX8Di3j19UcSw0AJJImwWN0/edit
