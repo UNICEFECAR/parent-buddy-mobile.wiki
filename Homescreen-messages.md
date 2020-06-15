@@ -1,4 +1,4 @@
-- We will create new entity type in CMS (Home screen messages)
+- We check with Panta for him to create new entity type in CMS (Home screen messages)
 - It will have these fields
     - title
 - These messages are shown each day
