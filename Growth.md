@@ -27,6 +27,9 @@
     - Texts are hard coded and localized
     - Which text is shown depends only on baby birth date
 - Card 2: Chart - Weight for height
+    - Chart data is taken from [here](https://docs.google.com/spreadsheets/d/1y5BX-e_wi4--daURWwYFIBNsIqiDre9ZESgwpnlB-J0/edit#gid=0)
+    - Data is different for child gender and age
+    - Chart given [here](https://docs.google.com/spreadsheets/d/1y5BX-e_wi4--daURWwYFIBNsIqiDre9ZESgwpnlB-J0/edit#gid=1960408362) is not what we discussed. We said there is one area, not two 🚨🚨🚨
 - Card 3: Interpretation for current "Weight for height"
     - It will show one of X texts (hard coded not from CMS, localized)
     - "Vise o rastu deteta" open article screen
