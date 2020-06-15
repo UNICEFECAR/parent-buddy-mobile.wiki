@@ -34,6 +34,10 @@
     - Chart given [here](https://docs.google.com/spreadsheets/d/1y5BX-e_wi4--daURWwYFIBNsIqiDre9ZESgwpnlB-J0/edit#gid=1960408362) is not what we discussed. We said there is one area, not two 🚨🚨🚨
 - Card 3: Interpretation for current "Weight for height"
     - Texts are taken from [here](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit#gid=1372613002)
+    - Column A contains range that activates given message
+        - Column E contains text to show
+        - Column F contains child age that should be taken into account
+        - All other columns are irrelevant for mobile app
     - Texts are hard coded and localized (should not be entered in CMS)
     - "Vise o rastu deteta" open article screen
         - ID of article is hard coded
