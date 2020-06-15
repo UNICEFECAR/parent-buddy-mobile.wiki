@@ -29,6 +29,8 @@
 - Card 2: Chart - Weight for height
     - Chart data is taken from [here](https://docs.google.com/spreadsheets/d/1y5BX-e_wi4--daURWwYFIBNsIqiDre9ZESgwpnlB-J0/edit#gid=0)
     - Data is different for child gender and age
+    - Grey are is created from lower line (SD4neg) and upper line (SD4)
+    - Full screen chart has orange areas. Lower line (SD4neg-SD3neg), Upper line (SD3-SD4)
     - Chart given [here](https://docs.google.com/spreadsheets/d/1y5BX-e_wi4--daURWwYFIBNsIqiDre9ZESgwpnlB-J0/edit#gid=1960408362) is not what we discussed. We said there is one area, not two 🚨🚨🚨
 - Card 3: Interpretation for current "Weight for height"
     - Texts are taken from [here](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit#gid=384322259)
