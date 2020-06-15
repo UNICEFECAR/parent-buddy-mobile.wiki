@@ -44,6 +44,7 @@
 - Card 4: Chart - Height for age
     - Chart data is taken from [here](https://docs.google.com/spreadsheets/d/1y5BX-e_wi4--daURWwYFIBNsIqiDre9ZESgwpnlB-J0/edit#gid=186025346)
     - Data is different for child gender and age
+    - Interpretation of columns is similar as for first chart
 - Card 5: Interpretation for current "Height for age"
     - Texts are taken from [here](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit#gid=384322259)
     - Texts are hard coded and localized
