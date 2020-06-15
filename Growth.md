@@ -35,7 +35,6 @@
     - Texts are taken from [here](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit#gid=1372613002)
         - Column A contains data range for which message is shown
             - For first chart use rows starting with "Vrednost težine za dužinu/visinu deteta"
-            - For second chart use rows starting with "Vrednost dužine/visine deteta"
         - Column E contains text to show
         - Column F contains child age that should be taken into account
         - Column D contains linked article ID
@@ -49,7 +48,7 @@
     - Interpretation of columns is similar as for first chart
 - Card 5: Interpretation text for current "Height for age"
     - Texts are taken from [here](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit#gid=1372613002)
-        - Data is not given in the format thats used in mobile app, need clarifications 🚨🚨🚨
+        - For second chart use rows starting with "Vrednost dužine/visine deteta"
     - Texts are hard coded and localized
     - "Vise o rastu deteta" open article screen
         - ID of article is hard coded
