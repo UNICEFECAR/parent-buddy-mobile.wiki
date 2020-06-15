@@ -7,6 +7,18 @@
     - Show button: "Pratite i podsticite detetov razvoj"
         - When this button is clicked it opens main growth screen
 
+## Main development screen: No birthday is entered
+
+- [Mockup](https://invis.io/GBUJ3D6CV3E#/397935205_Razvojne_Prekretnice_-_Prazno_Stanje_V2)
+- Show development cards for all periods
+    - Periods are hard coded [here](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit#gid=0)
+- Button "Popunite upitnik" is not shown
+- Button "Vise o ovom razvojnom periodu" is shown
+    - It opens a hard coded article id
+    - There are two id for both genders
+
+## Main development screen: Birthday is entered
+
 
 ## OLD 🚨🚨🚨
 https://docs.google.com/document/d/1GVfcP_W9fqwS_GhRuY-_pX8Di3j19UcSw0AJJImwWN0/edit
