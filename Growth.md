@@ -25,7 +25,7 @@
 ## Main growth screen: If user has not entered any growth measurements
 
 - If date birth is NOT entered, show same notification as on [home screen](https://invis.io/GBUJ3D6CV3E#/390238732_Home_Stranica_-_Prvi_Bebini_Podaci) to enter it
-- [If date birth is entered / and no measurements given](https://invis.io/GBUJ3D6CV3E#/420169349_Rast_Bebe_-_Pocetno_Stanje)
+- [If date birth is entered and no measurements given](https://invis.io/GBUJ3D6CV3E#/420169349_Rast_Bebe_-_Pocetno_Stanje)
     - Card: Info about that period
     - Card: Enter measurements
 
