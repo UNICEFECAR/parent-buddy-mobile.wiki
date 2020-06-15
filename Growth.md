@@ -2,7 +2,7 @@
 
 - Growth mockup screens start from [here](https://invis.io/GBUJ3D6CV3E#/390239334_Navigacija_-_Rast_Bebe)
 - [Introductory texts](https://docs.google.com/spreadsheets/d/18Hhd6XCvu7_8TDp4zqyZbMQNE-JY3S8uPY-A-ULA6Zg/edit#gid=0)
-- [Scenario texts for growth](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit#gid=384322259)
+- [Interpretation texts](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit#gid=1372613002)
 - [Growth chart data](https://docs.google.com/spreadsheets/d/1y5BX-e_wi4--daURWwYFIBNsIqiDre9ZESgwpnlB-J0/edit#gid=0)
     - Grey / orange data is created from this data
 - [Feature file](https://github.com/byteout/halo-beba/blob/master/mobile/features/child-growth.feature)
@@ -33,7 +33,7 @@
     - Full screen chart has orange areas. Lower line (SD4neg-SD3neg), Upper line (SD3-SD4)
     - Chart given [here](https://docs.google.com/spreadsheets/d/1y5BX-e_wi4--daURWwYFIBNsIqiDre9ZESgwpnlB-J0/edit#gid=1960408362) is not what we discussed. We said there is one area, not two 🚨🚨🚨
 - Card 3: Interpretation for current "Weight for height"
-    - Texts are taken from [here](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit#gid=384322259)
+    - Texts are taken from [here](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit#gid=1372613002)
     - Texts are hard coded and localized
     - "Vise o rastu deteta" open article screen
         - ID of article is hard coded
