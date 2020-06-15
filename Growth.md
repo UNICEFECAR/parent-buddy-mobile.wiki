@@ -35,7 +35,7 @@
 - Card 3: Interpretation for current "Weight for height"
     - Texts are taken from [here](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit#gid=1372613002)
         - Data is not given in the format thats used in mobile app, need clarifications 🚨🚨🚨
-    - Column A contains data range for which message is shown. How can this be used on both charts? 🚨🚨🚨
+        - Column A contains data range for which message is shown. How can this be used on both charts? 🚨🚨🚨
         - Column E contains text to show
         - Column F contains child age that should be taken into account
         - Column D contains linked article ID
