@@ -5,3 +5,5 @@
 - Development diary
     - [Growth](https://github.com/byteout/halo-beba/wiki/Growth)
     - [Development](https://github.com/byteout/halo-beba/wiki/Development)
+- Other
+    - [About US](https://github.com/byteout/halo-beba/wiki/About-Us)
