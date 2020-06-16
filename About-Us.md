@@ -4,3 +4,4 @@
 - Show About US html in About Us screen
 - Show 2 native buttons that are currently at the end of the current About Us page
     - Those buttons will maybe have to be fixed at the bottom of the screen
+- Custom entity About Us has to be created in CMS
