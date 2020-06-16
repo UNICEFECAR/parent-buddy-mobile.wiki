@@ -34,9 +34,9 @@
     - Texts are taken from [here](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit#gid=1372613002)
         - Column A contains data range for which message is shown
             - For first chart use rows starting with "Vrednost težine za dužinu/visinu deteta"
-        - Column E contains text to show
-        - Column F contains child age that should be taken into account
-        - Column D contains linked article ID
+        - Column D contains text to show
+        - Column E contains child age that should be taken into account
+        - Column C contains linked article ID
         - All other columns are irrelevant for mobile app
     - Texts are hard coded and localized (should not be entered in CMS)
     - "Vise o rastu deteta" open article screen
