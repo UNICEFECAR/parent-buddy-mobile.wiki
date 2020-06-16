@@ -3,5 +3,5 @@
     - title
 - These messages are shown each day
 - When user opens the app first time, first message that was added in CMS is shown
-- Next time user opens the app, next message that was entered in CMS is shown
+- Next time user opens the app, next message that was entered in CMS is shown, but not if s/he opens the app within the same day – within the same day, same message is shown.  
 - etc.
