@@ -52,3 +52,16 @@
     - "Vise o rastu deteta" open article screen
         - ID of article is hard coded
 - Card 6: Last measurement data
+
+## All measurements screen
+
+- Looks like [this](https://invis.io/GBUJ3D6CV3E#/390239339_Sve_Mere) mockup
+
+## Enter measurement screen
+
+- Looks like [this](https://invis.io/GBUJ3D6CV3E#/415705070_Novo_Merenje_-_Kod_Kuc-e) mockup
+    - Fields related to vaccination will not be created at this point because we dont have vaccination finished
+
+## Full screen chart screen
+
+- Looks like [this](https://invis.io/GBUJ3D6CV3E#/415733042_Rast_Bebe_-_Maximized_Chart) mockup
