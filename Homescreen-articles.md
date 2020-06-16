@@ -33,7 +33,7 @@
         - Is described in previous section of this document
 - Razvoj dece
     - Featured article is same as one in [child development functionality](https://github.com/byteout/halo-beba/wiki/Development#main-development-screen-no-birthday-is-entered).
-    - That article is referenced there with "It opens a hard coded article id"
+        - That article is referenced there with "It opens a hard coded article id"
     - Bellow the featured article there is a list of 5 articles
         - Those are random articles for current child age and within "development" category
     - Shows articles for each of the 3 remaining categories from development diary (Growth, Vaccination, Health checkups)
