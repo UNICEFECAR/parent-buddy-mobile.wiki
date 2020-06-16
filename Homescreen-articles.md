@@ -22,6 +22,7 @@
     - It shows all articles from that category
     - First will show articles with child age tag of the current birthday
     - Then it will show all other articles from chosen category still sorted by age, ie. the further we go, the articles are for the elderly
+   - The articles for the younger age are displayed at the end (wheel)
 
 
 ## Development period is in effect
@@ -43,3 +44,4 @@
             - It shows all articles from that category
             - First will show articles with child age tag of the current birthday
             - Then it will show all other articles from chosen category, still sorted by age, ie. the further we go, the articles are for the elderly
+            - The articles for the younger age are displayed at the end (wheel)
