@@ -10,4 +10,4 @@
 
 ## Other
 
-
+- [About Us](https://github.com/byteout/halo-beba/wiki/About-Us)
