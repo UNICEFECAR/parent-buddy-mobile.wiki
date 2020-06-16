@@ -60,7 +60,7 @@
 ## Enter measurement screen
 
 - Looks like [this](https://invis.io/GBUJ3D6CV3E#/415705070_Novo_Merenje_-_Kod_Kuc-e) mockup
-    - Fields related to vaccination will not be created at this point because we dont have vaccination finished
+- Fields related to vaccination will not be created at this point because we dont have vaccination finished
 
 ## Full screen chart screen
 
