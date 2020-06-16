@@ -7,7 +7,7 @@
 - Shows 5 articles per category
 - Articles are randomly chosen each time user opens the app
 - Click on "All articles" open show articles screen
-    - It shows all articles according to [feature file](https://github.com/byteout/halo-beba/blob/master/mobile/features/show-article.feature)
+    - It shows all articles according to the child age tag
 
 ## Birthdate is entered
 
@@ -16,12 +16,12 @@
 - Shows 6 main categories (from main menu)
     - Categories are shown in this order: Play & learning, responsive parenting, health & wellbeing, nutrition & breastfeeding, safety & protection, parenting corner
 - Shows 5 articles per category
-- Articles are randomly chosen for current child age - [shown according to the feature file](https://github.com/byteout/halo-beba/blob/master/mobile/features/show-article.feature)
+- Articles are randomly chosen for current child age
     - If there are no articles for current child age choose next child age
 - Click on "All articles" open show articles screen
     - It shows all articles from that category
     - First will show articles with child age tag of the current birthday
-    - Then it will show all other articles from chosen category still sorted by age, ie. the further we go, the articles are for the elderly [according to feature file](https://github.com/byteout/halo-beba/blob/master/mobile/features/show-article.feature)
+    - Then it will show all other articles from chosen category still sorted by age, ie. the further we go, the articles are for the elderly
 
 
 ## Development period is in effect
@@ -37,9 +37,9 @@
     - Bellow the featured article there is a list of 5 articles
         - Those are random articles for current child age and within "development" category
     - Shows articles for each of the 3 remaining categories from development diary (Growth, Vaccination, Health checkups)
-        - Articles are randomly chosen for current child age and are shown [according to the feature file](https://github.com/byteout/halo-beba/blob/master/mobile/features/show-article.feature)
+        - Articles are randomly chosen for current child age
             - If there are no articles for current child age choose next child age
         - Click on "All articles" open show articles screen
             - It shows all articles from that category
             - First will show articles with child age tag of the current birthday
-            - Then it will show all other articles from chosen category, still sorted by age, ie. the further we go, the articles are for the elderly [according to the feature file](https://github.com/byteout/halo-beba/blob/master/mobile/features/show-article.feature)
+            - Then it will show all other articles from chosen category, still sorted by age, ie. the further we go, the articles are for the elderly
