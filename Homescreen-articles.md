@@ -34,7 +34,7 @@
         - Is described in previous section of this document
 - Razvoj dece
     - Whole this section will be visible only when child is 10 days before development period, and 10 days after he reaches the period
-    - Featured article is same as one in [child development functionality](https://github.com/byteout/halo-beba/wiki/Development#main-development-screen-no-birthday-is-entered).
+    - Featured article is same as one in [child development functionality](https://github.com/byteout/halo-beba/wiki/Development#main-development-screen-no-birthday-is-entered).The same as in child development category it should be aligned with child age and child gender.
         - That article is referenced there with "It opens a hard coded article id"
     - Bellow the featured article there is a list of 5 articles
         - Those are random articles for current child age and within "development" category
