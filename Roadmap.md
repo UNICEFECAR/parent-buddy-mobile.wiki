@@ -13,7 +13,7 @@ Till Tuesday, July 7:
 - CMS has the full multi language support
 
 Till Friday, July 17: 
-- Child Growth 
+- [Child growth](https://github.com/byteout/halo-beba/wiki/Growth) 
 - Child Development
 - Home daily messages
 
