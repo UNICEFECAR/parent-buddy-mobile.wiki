@@ -15,7 +15,7 @@ Till Tuesday, July 7:
 Till Friday, July 17: 
 - [Child growth](https://github.com/byteout/halo-beba/wiki/Growth) 
 - [Child development](https://github.com/byteout/halo-beba/wiki/Development)
-- Home daily messages
+- [Home daily messages](https://github.com/byteout/halo-beba/wiki/Homescreen-messages)
 
 Till Wednesday, July 22:
 - App is ready for the client to test
