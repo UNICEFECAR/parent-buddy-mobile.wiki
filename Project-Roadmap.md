@@ -1,0 +1,31 @@
+Roadmap of the 1st app release: (https://drive.google.com/file/d/1tOQpACTw2ufn7lBXaPjXXNlb_bJdTLZ-/view?usp=sharing)
+
+Till Thursday, June 25:
+- 
+- Screen that lists articles from category
+- About us
+- Api changes for about us
+
+Till Tuesday, June 30:
+- App is ready for the client to test
+
+Till Tuesday, July 7:
+- CMS has the full multi language support
+
+Till Friday, July 17: 
+- Child Growth 
+- Child Development
+- Home daily messages
+
+Till Wednesday, July 22:
+- App is ready for the client to test
+
+Till Wednesday, July 29: 
+- Functionality to choose a language and a country
+
+Till August 5:
+- Testing feedback review and bugs fixes
+
+Till August 7:
+- First app release on Google and Apple stores
+ 
