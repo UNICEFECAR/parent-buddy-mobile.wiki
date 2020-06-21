@@ -14,7 +14,7 @@ Till Tuesday, July 7:
 
 Till Friday, July 17: 
 - [Child growth](https://github.com/byteout/halo-beba/wiki/Growth) 
-- Child Development
+- [Child development](https://github.com/byteout/halo-beba/wiki/Development)
 - Home daily messages
 
 Till Wednesday, July 22:
