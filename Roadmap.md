@@ -3,7 +3,7 @@ Roadmap of the 1st app release: https://drive.google.com/file/d/1tOQpACTw2ufn7lB
 Till Thursday, June 25:
 - Homescreen articles
 - Screen that lists articles from category
-- About us
+- [About us](https://github.com/byteout/halo-beba/wiki/About-Us)
 - Api changes for about us
 
 Till Tuesday, June 30:
