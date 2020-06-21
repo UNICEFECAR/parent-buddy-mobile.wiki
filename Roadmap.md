@@ -1,8 +1,8 @@
 [Roadmap of the 1st app release](https://drive.google.com/file/d/1tOQpACTw2ufn7lBXaPjXXNlb_bJdTLZ-/view?usp=sharing): 
 
 Till Thursday, June 25:
-- Homescreen articles
-- Screen that lists articles from category
+- [Homescreen articles](https://github.com/byteout/halo-beba/wiki/Homescreen-articles)
+- Screen that lists [articles from category](https://github.com/byteout/halo-beba/wiki/Homescreen-articles)
 - [About us](https://github.com/byteout/halo-beba/wiki/About-Us)
 - Api changes for about us
 
