@@ -1,4 +1,4 @@
-Roadmap of the 1st app release: https://drive.google.com/file/d/1tOQpACTw2ufn7lBXaPjXXNlb_bJdTLZ-/view?usp=sharing
+[Roadmap of the 1st app release](https://drive.google.com/file/d/1tOQpACTw2ufn7lBXaPjXXNlb_bJdTLZ-/view?usp=sharing): 
 
 Till Thursday, June 25:
 - Homescreen articles
