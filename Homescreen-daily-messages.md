@@ -1,4 +1,4 @@
-- Custom entity Home screen messages has to be created in CMS 
+- Custom entity Home daily screen messages has to be created in CMS 
 - It will have these fields
     - title
 - These messages are shown each day
