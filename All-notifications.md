@@ -1,0 +1,1 @@
+All activities regarding all (?) notifications should be presented [this way](https://projects.invisionapp.com/d/main#/console/18748034/390239759/preview#project_console)
