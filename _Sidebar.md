@@ -1,4 +1,6 @@
 - [Home](https://github.com/byteout/halo-beba/wiki)
+- General
+    - [Roadmap](https://github.com/byteout/halo-beba/wiki/Project-Roadmap)
 - Home screen
     - [Home screen messages](https://github.com/byteout/halo-beba/wiki/Homescreen-messages)
     - [Articles](https://github.com/byteout/halo-beba/wiki/Homescreen-articles)
