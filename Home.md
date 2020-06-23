@@ -1,4 +1,4 @@
-## GENERAL
+## General
 
 - [Roadmap](https://github.com/byteout/halo-beba/wiki/Project-Roadmap)
 
