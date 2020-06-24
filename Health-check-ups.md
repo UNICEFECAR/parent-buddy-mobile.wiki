@@ -8,7 +8,7 @@ https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/417519069
    - Current age has two cards for user to fill in: regular and additional check-up. Both cards are active only during current age period. 
    - There is only **one **regular check-up during one age period. It should be named "Sledeći redovni pregled"
    - There can be unlimited number of additional check-ups named "Vanredni lekarski pregled". **Where is a button for additional check-ups on the mock-up?**
-*  At this mock-up child is 17-24 months old. All health check-ups for the previous age periods should be shown marked with green checkmark as on the mockup if user has filled in mandatory fields in the health [check-up screen](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239437). **How should be marked health check-ups which were not filled in?Should they be available to fill in later** 
+*  At this mock-up child is 17-24 months old. All health check-ups for the previous age periods should be shown marked with green checkmark as on the mockup if user has filled in mandatory fields in the health [check-up screen](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239437). **How should be marked health check-ups which were not filled in?Should they be available to fill in later**** User can not change data in previous age periods?**
 * All data collected from previous regular and additional health check-ups (date of check-up, vaccinations, weight and height, doctor's advice/comment) is reflected at this screen 
 
 **Card "Sledeci redovni pregled"**
@@ -29,4 +29,9 @@ https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239436
 When user clicks "Dodajte podsetnik za pregled" it leads him to this screen: **(nije na mock-up)**
 https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239453
    
+Connection to other features?
+Growth - measurements at doctor should be displayed at this feature **(at regular or additional check-up?)**
+       - measurements at home are not displayed at this feature
+
+
 
