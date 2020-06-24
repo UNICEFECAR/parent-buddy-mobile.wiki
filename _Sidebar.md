@@ -14,6 +14,7 @@
     - [Growth](https://github.com/byteout/halo-beba/wiki/Growth)
     - [Development](https://github.com/byteout/halo-beba/wiki/Development)
     - [Health check-ups](https://github.com/byteout/halo-beba/wiki/Health-check-ups) 
+    - [Vaccinations](https://github.com/byteout/halo-beba/wiki/Vaccinations)
 - Other
     - [About US](https://github.com/byteout/halo-beba/wiki/About-Us)
     - [Two children](https://github.com/byteout/halo-beba/wiki/Two-children)
