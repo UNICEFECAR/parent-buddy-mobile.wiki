@@ -7,8 +7,10 @@ https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/417519069
 * There are two types of check-ups: regular and additional
    - Current age has two cards for user to fill in: regular and additional check-up. Both cards are active only during current age period. 
    - There is only **one **regular check-up during one age period. It should be named "Sledeći redovni pregled"
-   - There can be unlimited number of additional check-ups named "Vanredni lekarski pregled". **Where is a button for additional check-ups on the mock-up?**
-*  At this mock-up child is 17-24 months old. All health check-ups for the previous age periods should be shown marked with green checkmark as on the mockup if user has filled in mandatory fields in the health [check-up screen](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239437). **How should be marked health check-ups which were not filled in?Should they be available to fill in later**** User can not change data in previous age periods?**
+   - There can be unlimited number of additional check-ups named "Vanredni lekarski pregled". That is why this card should be always available. If user fills it in, another card appears.
+*  At this mock-up child is 17-24 months old. All health check-ups for the previous age periods should be shown marked with green checkmark as on the mockup if user has filled in mandatory fields in the health [check-up screen](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239437). He can say "yes" or "no" and it will mean that mandatory field has been filled in.
+* If he said "yes" but hasn't entered required data in additional text boxes "Težina, g", "Visina, cm" and/or check boxes on vaccinations, he has no ability to change these fields in the future. Such health check-up cards should be marked with blue exclamation mark as shown on the mockup. 
+* User can not change data in previous age periods, but user can read related articles for all age periods.
 * All data collected from previous regular and additional health check-ups (date of check-up, vaccinations, weight and height, doctor's advice/comment) is reflected at this screen 
 
 **Card "Sledeci redovni pregled"**
@@ -21,13 +23,13 @@ https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239435
 When user clicks "Dodajte podsetnik za pregled" it leads him to this screen:
 https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239453
 
-**Card "Vanredni lekarski pregled"** (should be always shown)
+**Card "Vanredni lekarski pregled"** (should be always available for the current age period)
 When user clicks "Upišite podatke sa pregleda" it leads him to this screen:
 https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239436
     - The same logics applies as with regular health check-up
  
-When user clicks "Dodajte podsetnik za pregled" it leads him to this screen: **(nije na mock-up)**
-https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239453  - TO BE CONFIRMED
+When user clicks "Dodajte podsetnik za pregled" it leads him to this screen: 
+https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239453 
    
 Connection to other features?
 Growth - measurements at doctor should be displayed at this feature **(at regular or additional check-up?)**
