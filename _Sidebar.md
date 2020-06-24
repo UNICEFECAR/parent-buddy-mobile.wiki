@@ -5,6 +5,7 @@
     - [Home screen messages](https://github.com/byteout/halo-beba/wiki/Homescreen-messages)
     - [Articles](https://github.com/byteout/halo-beba/wiki/Homescreen-articles)
 - Home screen notifications
+    - [All notifications](https://github.com/byteout/halo-beba/wiki/All-notifications)
     -  [Homescreen check-ups and vaccination notifications](https://github.com/byteout/halo-beba/wiki/Homescreen-check-ups-and-vaccination-notifications)
     - [Homescreen checkup reminder](https://github.com/byteout/halo-beba/wiki/Homescreen-checkup-reminder) 
     - [Homescreen measurement notifications](https://github.com/byteout/halo-beba/wiki/Homescreen-measurement-notifications)
