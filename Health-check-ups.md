@@ -21,13 +21,13 @@ https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239435
 When user clicks "Dodajte podsetnik za pregled" it leads him to this screen:
 https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239453
 
-**Card "Vanredni lekarski pregled"**
+**Card "Vanredni lekarski pregled"** (should be always shown)
 When user clicks "Upišite podatke sa pregleda" it leads him to this screen:
 https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239436
     - The same logics applies as with regular health check-up
  
 When user clicks "Dodajte podsetnik za pregled" it leads him to this screen: **(nije na mock-up)**
-https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239453
+https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239453  - TO BE CONFIRMED
    
 Connection to other features?
 Growth - measurements at doctor should be displayed at this feature **(at regular or additional check-up?)**
