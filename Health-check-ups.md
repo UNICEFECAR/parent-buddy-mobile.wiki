@@ -16,7 +16,7 @@ When user clicks "Upišite podatke sa pregleda" it leads him to this screen:
 https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239435
     - All fields except doctor's advice/comment are mandatory
     - If user clicks "Da" for "Da li je dete izmereno" additional text boxes "Težina, g", "Visina, cm" are displayed as shown on [this mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/417451991)
-    - If user clicks "Da" for "Da li je dete primilo vakcinu?" additional check boxes on vaccinations are displayed. Each check box has accordion with the information about vaccination which will be described in this [wiki file](https://github.com/byteout/halo-beba/wiki/Vaccinations). Check boxes consists of vaccinations a baby hasn't received in the previous periods and vaccinations for the current age period (same logics as with milestones)
+    - If user clicks "Da" for "Da li je dete primilo vakcinu?" additional check boxes on vaccinations are displayed. Each check box has accordion with the information about vaccination which will be described in this [wiki file](https://github.com/byteout/halo-beba/wiki/Vaccinations). Check boxes consists of vaccinations a baby hasn't received  in the previous periods "Vakcine iz prethodnog perioda" and vaccinations for the current age period "Vakcine planirane u ...periodu" (same logics as with milestones) 
 
 When user clicks "Dodajte podsetnik za pregled" it leads him to this screen:
 https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239453
