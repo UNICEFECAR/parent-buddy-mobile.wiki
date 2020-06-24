@@ -4,6 +4,8 @@
 - Home screen
     - [Home screen messages](https://github.com/byteout/halo-beba/wiki/Homescreen-messages)
     - [Articles](https://github.com/byteout/halo-beba/wiki/Homescreen-articles)
+- Home screen notifications
+    -  [Homescreen check-ups and vaccination notifications](https://github.com/byteout/halo-beba/wiki/Homescreen-check-ups-and-vaccination-notifications)
 - Development diary
     - [Growth](https://github.com/byteout/halo-beba/wiki/Growth)
     - [Development](https://github.com/byteout/halo-beba/wiki/Development)
