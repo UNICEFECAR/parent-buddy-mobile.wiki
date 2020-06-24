@@ -1,14 +1,25 @@
 https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/417519069
+* This screen lists all age periods indicated at [this file](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing) 
+    - This file should be updated with the following data which will be hardcoded:
+           - name of age period
+           - final texts for all scenarios depending on data which user has entered or not
+           - ID of the hardcoded article which appears when user clicks on "Vise o pregledima u ovom periodu". The relevant article should be shown only in accordance with child age tag.
 * There are two types of check-ups: regular and additional
-   - Current age has two cards for user to fill in: regular and additional check-up. These cards are active during the whole age period. 
-   - Calendar of regular check-up is given at this [link](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
-   - There is only **one **regular check-up during one age period.
-   - There can be unlimited number of additional check-ups. **Where is it shown on mock-up?**
-* At this mock-up child is 17-24 months old
+   - Current age has two cards for user to fill in: regular and additional check-up. Both cards are active only during current age period. 
+   - There is only **one **regular check-up during one age period. It should be named "Sledeći redovni pregled"
+   - There can be unlimited number of additional check-ups named "Vanredni lekarski pregled". **Where is a button for additional check-ups on the mock-up?**
+*  At this mock-up child is 17-24 months old. All health check-ups for the previous age periods should be shown marked with green checkmark as on the mockup if user has filled in mandatory fields in the health [check-up screen](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239437). **How should be marked health check-ups which were not filled in?Should they be available to fill in later** 
+* All data collected from previous regular and additional health check-ups is reflected at this screen 
 
+
+When user clicks "Upišite podatke sa pregleda" it leads him to this screen:
+https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239435
+* 
 
 * Health check-up date:
     - If user enters data about health check-up date, it should be shown below health check-up title
-    -
+    - All fields except Comment are mandatory
+    - If user clicks "Da" for "Da li je dete izmereno" additional text boxes "Težina, g", "Visina, cm" are displayed as shown on [this mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/417451991)
+    - If user clicks "Da" for "Da li je dete primilo vakcinu?" additional check boxes on vaccinations are displayed. Each check box has accordion with the information about vaccination which will be described in this wiki file
    
 
