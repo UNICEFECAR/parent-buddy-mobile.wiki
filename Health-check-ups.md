@@ -9,17 +9,24 @@ https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/417519069
    - There is only **one **regular check-up during one age period. It should be named "Sledeći redovni pregled"
    - There can be unlimited number of additional check-ups named "Vanredni lekarski pregled". **Where is a button for additional check-ups on the mock-up?**
 *  At this mock-up child is 17-24 months old. All health check-ups for the previous age periods should be shown marked with green checkmark as on the mockup if user has filled in mandatory fields in the health [check-up screen](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239437). **How should be marked health check-ups which were not filled in?Should they be available to fill in later** 
-* All data collected from previous regular and additional health check-ups is reflected at this screen 
+* All data collected from previous regular and additional health check-ups (date of check-up, vaccinations, weight and height, doctor's advice/comment) is reflected at this screen 
 
-
+**Card "Sledeci redovni pregled"**
 When user clicks "Upišite podatke sa pregleda" it leads him to this screen:
 https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239435
-* 
-
-* Health check-up date:
-    - If user enters data about health check-up date, it should be shown below health check-up title
-    - All fields except Comment are mandatory
+    - All fields except doctor's advice/comment are mandatory
     - If user clicks "Da" for "Da li je dete izmereno" additional text boxes "Težina, g", "Visina, cm" are displayed as shown on [this mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/417451991)
     - If user clicks "Da" for "Da li je dete primilo vakcinu?" additional check boxes on vaccinations are displayed. Each check box has accordion with the information about vaccination which will be described in this [wiki file](https://github.com/byteout/halo-beba/wiki/Vaccinations). Check boxes consists of vaccinations a baby hasn't received in the previous periods and vaccinations for the current age period (same logics as with milestones)
+
+When user clicks "Dodajte podsetnik za pregled" it leads him to this screen:
+https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239453
+
+Card "Vanredni lekarski pregled"
+When user clicks "Upišite podatke sa pregleda" it leads him to this screen:
+https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239436
+    - The same logics applies as with regular health check-up
+ 
+When user clicks "Dodajte podsetnik za pregled" it leads him to this screen: **(nije na mock-up)**
+https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239453
    
 
