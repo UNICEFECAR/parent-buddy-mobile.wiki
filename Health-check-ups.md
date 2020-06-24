@@ -20,6 +20,6 @@ https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239435
     - If user enters data about health check-up date, it should be shown below health check-up title
     - All fields except Comment are mandatory
     - If user clicks "Da" for "Da li je dete izmereno" additional text boxes "Težina, g", "Visina, cm" are displayed as shown on [this mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/417451991)
-    - If user clicks "Da" for "Da li je dete primilo vakcinu?" additional check boxes on vaccinations are displayed. Each check box has accordion with the information about vaccination which will be described in this wiki file
+    - If user clicks "Da" for "Da li je dete primilo vakcinu?" additional check boxes on vaccinations are displayed. Each check box has accordion with the information about vaccination which will be described in this [wiki file](https://github.com/byteout/halo-beba/wiki/Vaccinations). Check boxes consists of vaccinations a baby hasn't received in the previous periods and vaccinations for the current age period (same logics as with milestones)
    
 
