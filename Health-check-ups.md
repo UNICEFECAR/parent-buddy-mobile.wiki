@@ -21,7 +21,7 @@ https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239435
 When user clicks "Dodajte podsetnik za pregled" it leads him to this screen:
 https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239453
 
-Card "Vanredni lekarski pregled"
+**Card "Vanredni lekarski pregled"**
 When user clicks "Upišite podatke sa pregleda" it leads him to this screen:
 https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239436
     - The same logics applies as with regular health check-up
