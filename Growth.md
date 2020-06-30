@@ -59,6 +59,7 @@
 ## All measurements screen
 
 - Looks like [this](https://invis.io/GBUJ3D6CV3E#/390239339_Sve_Mere) mockup
+**- All measurements entered at Health Check-up functionality should be reflected at this screen**
 
 ## Enter measurement screen
 
