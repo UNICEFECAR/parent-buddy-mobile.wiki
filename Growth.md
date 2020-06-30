@@ -54,7 +54,7 @@
 - Card 6: Last measurement data
 
 **## All measurements entered at Health Check-up functionality should be reflected in Growth functionality (both in charts and interpretation texts)**
- - If user enters measurement data both in Health check-up and Growth during the same day, data from Health check-up prevails data in Growth  
+** - Measurements which are transferred from Health Check-up can not be edited in Growth. User can enter measurements in Growth for another day but not for the day he entered measurement in Health Check-up. **
 
 ## All measurements screen
 
