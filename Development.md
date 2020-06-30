@@ -35,7 +35,7 @@
 - Header title has text and date
     - title is hardcoded
 - Screen title is the same as on period card on previous screen (it's taken from [here](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit#gid=0))
-- Subtitle is always same for all periods
+- When user enters screen for the first time subtitle is always same for all periods
     - "Sposobnosti i veštine iz ovog perioda koje dete treba da osvoji:"
 - Rows with checkboxes
     - Rows are all milestones taken from CMS filtered by child age tag
