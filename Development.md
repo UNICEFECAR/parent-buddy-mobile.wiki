@@ -49,5 +49,5 @@
 - Footer text
     - That is the warning text at the bottom of the screen
     - Texts are given in column F of this document 
-(https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit#gid=1372613002)
+(https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit#gid=0)
         
