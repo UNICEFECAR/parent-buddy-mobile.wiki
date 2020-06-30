@@ -43,11 +43,11 @@
     - By clicking the arrow, milestone content is shown, as shown [here](https://invis.io/GBUJ3D6CV3E#/397935206_Upitnik_O_Razvoju_Deteta_-_Pitanja_Prenes-ena_Iz_Prethodnog_Meseca)
         - Milestone content is HTML returned by CMS as body text field in milestone entity
         - Read more is list of related articles. When clicked regular Article screen is opened
-    - Milestones which are not checked are transferred to the next period and to all following periods until user checks them
-        - All unchecked milestones (from the current and from all previous periods) are shown at the top of the screen with the hardcoded title "Sposobnosti i veštine iz prethodnog perioda koje dete treba da osvoji:"
-       - All other milestones related to this period have hardcoded title "Sposobnosti i veštine iz ovog perioda koje dete osvaja:"
+    - Milestones which are not checked are moved to the top of the same screen. [Mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/397935207)
+        - All unchecked milestones have hardcoded title "Sposobnosti i veštine iz ovog perioda koje dete treba da osvoji:"
+       - All checked milestones have hardcoded title "Sposobnosti i veštine iz ovog perioda koje je dete osvojilo:"
 - Footer text
     - That is the warning text at the bottom of the screen
-    - Texts will be give in column F of this document 
+    - Texts are given in column F of this document 
 (https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit#gid=1372613002)
-        - Are they always the same for one language?
+        
