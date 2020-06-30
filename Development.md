@@ -3,7 +3,7 @@
 - [Mockup](https://invis.io/GBUJ3D6CV3E#/390239857_Home_Stranica_-_Razvojni_Doga-aji)
 - Show only if birthdays is entered
     - Show message: "Gvozden uskoro puni 3 meseca"
-    - Show this message 10 days before Gvozden has 3 months and 10 days after the birthday
+    - Show this message 10 days before Gvozden has 3 months 
     - Show button: "Pratite i podsticite detetov razvoj"
         - When this button is clicked it opens main growth screen
 
