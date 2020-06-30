@@ -5,7 +5,7 @@
     - Show message: "Gvozden uskoro puni 3 meseca"
     - Show this message 10 days before Gvozden has 3 months 
     - Show button: "Pratite i podsticite detetov razvoj"
-        - When this button is clicked it opens main growth screen
+        - When this button is clicked it opens main development screen
 
 ## Main development screen: No birthday is entered
 
