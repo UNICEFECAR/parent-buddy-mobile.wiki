@@ -53,6 +53,9 @@
         - ID of article is hard coded
 - Card 6: Last measurement data
 
+**## All measurements entered at Health Check-up functionality should be reflected in Growth functionality (both in charts and interpretation texts)**
+ - If user enters measurement data both in Health check-up and Growth during the same day, data from Health check-up prevails data in Growth  
+
 ## All measurements screen
 
 - Looks like [this](https://invis.io/GBUJ3D6CV3E#/390239339_Sve_Mere) mockup
