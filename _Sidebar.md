@@ -8,6 +8,7 @@
     - [All notifications](https://github.com/byteout/halo-beba/wiki/All-notifications)
     - [Homescreen Enter Birthday messages](https://github.com/byteout/halo-beba/wiki/HomeMessages-to-show-%22Enter-birthday%22-message) 
     -  [Homescreen check-ups and vaccination notifications](https://github.com/byteout/halo-beba/wiki/Homescreen-check-ups-and-vaccination-notifications)
+    - Notification about upcoming Birthday 
     - [Homescreen checkup reminder](https://github.com/byteout/halo-beba/wiki/Homescreen-checkup-reminder) 
     - [Homescreen measurement notifications](https://github.com/byteout/halo-beba/wiki/Homescreen-measurement-notifications)
 - Development diary
