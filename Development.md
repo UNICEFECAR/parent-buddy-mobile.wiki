@@ -9,9 +9,10 @@
 
 ## Main development screen: No birthday is entered
 
-- [Mockup](https://invis.io/GBUJ3D6CV3E#/397935205_Razvojne_Prekretnice_-_Prazno_Stanje_V2)
+- No mockup for this scenario. 
 - Show development cards for all periods
     - Periods are hard coded [here](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit#gid=0)
+    - All periods have no mark next to them like at the last card (7-9 months) at this [mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/397935205)
 - Button "Popunite upitnik" is not shown
 - Button "Vise o ovom razvojnom periodu" is shown
     - It opens a hard coded article id
