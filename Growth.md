@@ -63,10 +63,12 @@
 ## Enter measurement screen
 
 - Looks like [this](https://invis.io/GBUJ3D6CV3E#/415705070_Novo_Merenje_-_Kod_Kuc-e) mockup
-- Fields related to vaccination will not be created at this point because we dont have vaccination finished - **It was decided not have vaccination at this feature at all on the meeting 23.06.2020**
+- Fields related to vaccination will not be created at this point because we dont have vaccination finished - **It was decided not have vaccination at this feature at all on the meeting 23.06.2020 as it is shown in mock-up**
 
 ## Full screen chart screen
 
 - Looks like [this](https://invis.io/GBUJ3D6CV3E#/415733042_Rast_Bebe_-_Maximized_Chart) mockup
 
 ## If user chooses not to follow Growth functionality during onboarding process or in settings, do not show Child Growth in Drawer and do not show notifications about child measurements.
+
+ 
