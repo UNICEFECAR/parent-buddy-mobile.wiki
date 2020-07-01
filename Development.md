@@ -5,7 +5,7 @@
     - Show message: "Gvozden uskoro puni 3 meseca"
     - Show this message 10 days before Gvozden has 3 months 
     - Show button "Ažurirajte podatke o razvoju deteta" 10 days before Gvozden has 3 months in case user hasn't marked all milestones for the previous development periods
-        - When this button is clicked it opens main development screen (NISAM STAVILA da vodi na upitnik za konkretni razvojni period jer moze da bude vise nepopunjenih perioda)
+        - When this button is clicked it opens main development screen (NISAM STAVILA da vodi na upitnik za konkretni razvojni period jer moze da bude vise nepopunjenih perioda, a dugme moze da vodi samo na jedan ekran)
     - Show button: "Pratite i podstičite detetov razvoj" during first 10 days of development period 
         - When this button is clicked it opens screen with the milestones of current development period
 
@@ -38,7 +38,7 @@
 - Header title has text and date
     - title is hardcoded
 - Screen title is the same as on period card on previous screen (it's taken from [here](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit#gid=0))
-- When user enters screen for the first time subtitle is always same for all periods
+- Before user starts checking milestones time subtitle is always same for all periods
     - "Sposobnosti i veštine iz ovog perioda koje dete treba da osvoji:"
 - Rows with checkboxes
     - Rows are all milestones taken from CMS filtered by child age tag
