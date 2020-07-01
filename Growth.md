@@ -75,6 +75,5 @@
 
 - Looks like [this](https://invis.io/GBUJ3D6CV3E#/415733042_Rast_Bebe_-_Maximized_Chart) mockup
 
-## If user chooses not to follow Growth functionality during onboarding process or in settings, do not show Child Growth in Drawer and do not show notifications about child measurements.
 
  
