@@ -13,7 +13,7 @@
 -  When child's measurements are not updated ([mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390238739)), show "Podaci o merama deteta nisu ažurni" and button "Ažurirajte podatke o merama deteta" during a child's age shown in column E
    - Button "Ažurirajte podatke o merama deteta" leads to the [main Growth screen](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/420169349)
 - When child's measurements are updated ([mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390238738)), show "Podaci o merama deteta su ažurni" during a child's age shown in column B in [this document](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit?usp=sharing)
-- Show one of the messages from column D according to results of growth chart as reflected in column C during a child's age shown in column B
+   - Show one of the messages from column D according to results of growth chart as reflected in column C during a child's age shown in column B
 
 
 ## Main growth screen: If user has not entered any growth measurements
