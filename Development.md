@@ -53,5 +53,5 @@
     - That is the warning text at the bottom of the screen
     - Texts are given in column F of [this document](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit#gid=0) 
 
-## If user chooses not to follow Development functionality during onboarding process or in settings, do not show Child Development in Drawer and do not show notifications about development.
+
         
