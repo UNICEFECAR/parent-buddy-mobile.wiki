@@ -30,13 +30,17 @@
 - Do not show any buttons and any marks for the upcoming development periods.
 - Show button "Vise o ovom razvojnom periodu" for all periods
 
+- Development period has title ([Column B in the Sheet Razvoj deteta srpski of this document](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit?usp=sharing) and subtitle ([Column C in the Sheet Razvoj deteta srpski of this document](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit?usp=sharing)
+    - title is hardcoded
+- Development period has description ([Column D in the Sheet Razvoj deteta srpski of this document](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit?usp=sharing) 
+   - description is hardcoded
+- Show buttons and hardcoded article as described above 
+
 ## Edit period screen
 
 - [Mockup](https://invis.io/GBUJ3D6CV3E#/397935209_Upitnik_O_Razvoju_Deteta)
 - Milestones come from CMS
     - They are tagged by age
-- Header title has text ([Column B in the Sheet Razvoj deteta srpski of this document](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit?usp=sharing) and month ([Column C in the Sheet Razvoj deteta srpski of this document](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit?usp=sharing)
-    - title is hardcoded
 - Screen title is the same as on period card on previous screen (it's taken from [here](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit#gid=0))
 - Before user starts checking milestones time subtitle is always same for all periods
     - "Sposobnosti i veštine iz ovog perioda koje dete treba da osvoji:"
