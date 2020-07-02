@@ -15,6 +15,11 @@
 - No mockup for this scenario. 
 - Show development cards for all periods
     - Periods are hard coded [here](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit#gid=0)
+    - Development period has title ([Column B in the Sheet Razvoj deteta srpski](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit?usp=sharing) and subtitle ([Column C in the Sheet Razvoj deteta srpski of this document](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit?usp=sharing)
+    - title and subtitle are hardcoded
+- Development period has description ([Column D in the Sheet Razvoj deteta srpski](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit?usp=sharing) 
+   - description is hardcoded
+
     - All periods have no exclamation or check mark next to them like at the last card (7-9 months) at this [mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/397935205)
 - Button "Popunite upitnik" is not shown
 - Button "Vise o ovom razvojnom periodu" is shown
@@ -29,12 +34,7 @@
 - Show button "Ažurirajte upitnik o razvoju deteta" and red exclamation mark for previous development periods if not all milestones were checked as completed. Change button "Ažurirajte upitnik o razvoju deteta" to "Pogledajte upitnik o razvoju deteta" and red exclamation mark to green check mark when user checks all milestones as completed.
 - Do not show any buttons and any marks for the upcoming development periods.
 - Show button "Vise o ovom razvojnom periodu" for all periods
-
-- Development period has title ([Column B in the Sheet Razvoj deteta srpski of this document](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit?usp=sharing) and subtitle ([Column C in the Sheet Razvoj deteta srpski of this document](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit?usp=sharing)
-    - title is hardcoded
-- Development period has description ([Column D in the Sheet Razvoj deteta srpski of this document](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit?usp=sharing) 
-   - description is hardcoded
-- Show hardcoded article as described above 
+- Show titles, description and hardcoded article as described above 
 
 ## Edit period screen
 
