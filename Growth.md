@@ -6,7 +6,7 @@
 - [Growth chart data](https://docs.google.com/spreadsheets/d/1y5BX-e_wi4--daURWwYFIBNsIqiDre9ZESgwpnlB-J0/edit#gid=0)
     - Grey / orange data is created from this data
 
-## Home screen messages
+## Home screen messages (NOT CONFIRMED YET. PLEASE SKIP IT FOR NOW)
 
 - User has already entered child gender/name during onboarding
 - Until user enters baby birth data, [notify him to enter it](https://invis.io/GBUJ3D6CV3E#/390238732_Home_Stranica_-_Prvi_Bebini_Podaci) on the home screen
