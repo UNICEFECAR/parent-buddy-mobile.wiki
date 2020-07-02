@@ -34,7 +34,7 @@
     - title is hardcoded
 - Development period has description ([Column D in the Sheet Razvoj deteta srpski of this document](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit?usp=sharing) 
    - description is hardcoded
-- Show buttons and hardcoded article as described above 
+- Show hardcoded article as described above 
 
 ## Edit period screen
 
