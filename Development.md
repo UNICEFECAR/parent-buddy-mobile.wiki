@@ -46,7 +46,7 @@
     - "Sposobnosti i veštine iz ovog perioda koje dete treba da osvoji:"
 - Rows with checkboxes
     - Rows are all milestones taken from CMS filtered by child age tag
-        - Milestone title is shown near the checbox
+        - Milestone title is shown near the checkbox
     - By clicking the arrow, milestone content is shown, as shown [here](https://invis.io/GBUJ3D6CV3E#/397935206_Upitnik_O_Razvoju_Deteta_-_Pitanja_Prenes-ena_Iz_Prethodnog_Meseca)
         - Milestone content is HTML returned by CMS as body text field in milestone entity
         - Read more is list of related articles. When clicked regular Article screen is opened
@@ -55,7 +55,7 @@
        - All checked milestones have hardcoded title "Sposobnosti i veštine iz ovog perioda koje je dete osvojilo:"
 - Footer text
     - That is the warning text at the bottom of the screen
-    - Texts are given in column F of [this document](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit#gid=0) 
+    - Texts are given in column G of [this document](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit#gid=0) 
 
 
         
