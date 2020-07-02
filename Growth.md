@@ -29,7 +29,7 @@
 - Card 1: Growth description for current period
     - Texts are taken from [here](https://docs.google.com/spreadsheets/d/18Hhd6XCvu7_8TDp4zqyZbMQNE-JY3S8uPY-A-ULA6Zg/edit#gid=0)
     - Texts are hard coded and localized
-    - Which text is shown depends only on baby birth date
+    - Which text is shown depends only on baby birth date **(ON THE AGE IN DAYS, SAME TEXT CAN APPEAR EVEN IF NEW DATA ARE ENTERED IF MEASUREMENT HAPPENS BETWEEN GIVEN DAYS. @Aleksandra Jovic PLEASE ONCE AGAIN CHECK WITH AMIR IF GREY AREA IS BETWEEN SD4NEG AND SD4POS AND IF ORANGE IS BETWEEN SD3 AND SD4. IF YOU ARE SURE PLEASE JUST CONFIRM THAT IT IS IT).**
 - Card 2: Chart - Weight for height
     - Chart data is taken from [here](https://docs.google.com/spreadsheets/d/1y5BX-e_wi4--daURWwYFIBNsIqiDre9ZESgwpnlB-J0/edit#gid=0)
     - Data is different for child gender and age
@@ -58,7 +58,7 @@
         - ID of article is hard coded
 - Card 6: Last measurement data
 
-**## All measurements entered at Health Check-up functionality should be reflected in Growth functionality (both in charts and interpretation texts)**
+**## Besides all measurements entered in this functionality, all measurements entered at Health Check-up functionality should be also reflected in Growth functionality (both in charts and interpretation texts) and not vice versa (Data entered in Growth functionality is NOT reflected in Health Check-ups).**
 ** - Measurements which are transferred from Health Check-up can not be edited in Growth. User can enter measurements in Growth for another day but not for the day he entered measurement in Health Check-up. **
 
 ## All measurements screen
