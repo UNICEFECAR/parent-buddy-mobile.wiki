@@ -52,7 +52,7 @@
 - Content (title, category, cover picture, body text, embedded pictures and videos) and related articles are taken from CMS
 - If related articles are not given through CMS, show random articles from the same category.
 
-#Articles and FAQ search results
+# Articles and FAQ search results
 [Mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239058)
 - Search in title, body text and tags 
 - Results are sorted by age
