@@ -26,3 +26,5 @@ App should collects the following data if a user agrees to share his data in Ter
     - When user saves parent gender
 - onAdditionalChildEntered
     - When user enters additional child
+
+If new events are added/edited in the future, the app should be recompiled. 
