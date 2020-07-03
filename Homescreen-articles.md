@@ -46,3 +46,16 @@
             - First will show articles with child age tag of the current birthday
             - Then it will show all other articles from chosen category, still sorted by age, ie. the further we go, the articles are for the elderly
             - The articles for the younger age are displayed at the end (wheel)
+
+# Article screen
+[Mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239227)
+- Content (title, category, cover picture, body text, embedded pictures and videos) and related articles are taken from CMS
+- If related articles are not given through CMS, show random articles from the same category.
+
+#Articles and FAQ search results
+[Mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239058)
+- Search in title, body text and tags 
+- Results are sorted by age
+
+
+
