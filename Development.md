@@ -8,7 +8,7 @@
         - When this button is clicked it opens main development screen (NISAM STAVILA da vodi na upitnik za konkretni razvojni period jer moze da bude vise nepopunjenih perioda, a dugme moze da vodi samo na jedan ekran)
    
 - Show "Gvozden je napunio 3 meseca" during first 10 days of development period 
-- Show button: "Pratite i podstičite detetov razvoj" during first 10 days of development period 
+- Show button: "Pratite i podstičite detetov razvoj" during first 10 days of each month of child's life independently whether he checked milestones or not 
         - When this button is clicked it opens screen with the milestones of current development period
 
 
