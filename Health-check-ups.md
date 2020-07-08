@@ -15,7 +15,7 @@
 * When user clicks on "Vise o pregledima u ovom periodu, show  hardcoded article which ID is indicated in column H. The relevant article should be shown only in accordance with child age tag.  
 * User can not change data in previous age periods, but user can read hardcoded articles for all age periods.
 
-## There are two types of check-ups: regular and additional
+## There are two types of check-ups: regular (redovni) and additional (vanredni)
    - Current age has two cards for user to fill in: regular and additional check-up. Both cards are active only during current age period. 
    - There is only **one **regular check-up during one age period. It should be named "Sledeći redovni pregled"
    - There can be unlimited number of additional check-ups named "Vanredni lekarski pregled". That is why this card should be always available. If user fills it in, another card appears.
