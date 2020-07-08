@@ -1,12 +1,12 @@
-
-[Interpretation texts]((https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)) 
+## Resources
+[Interpretation texts](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
     - This file should be updated with the following data which will be hardcoded:
         * title of age period (column B)
         * sub-title of age period(column C)
         * ID to hardcoded article about vaccination (column E)
   
-* Main screen: https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/417519069      
-     - When user clicks on "Vise o pregledima u ovom periodu, show  hardcoded article which ID is indicated in column H. The relevant article should be shown only in accordance with child age tag.
+## Main screen: https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/417519069      
+  - When user clicks on "Vise o pregledima u ovom periodu, show  hardcoded article which ID is indicated in column H. The relevant article should be shown only in accordance with child age tag.  
 * There are two types of check-ups: regular and additional
    - Current age has two cards for user to fill in: regular and additional check-up. Both cards are active only during current age period. 
    - There is only **one **regular check-up during one age period. It should be named "Sledeći redovni pregled"
@@ -22,7 +22,7 @@ https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239435
 * All fields except doctor's advice/comment are mandatory
 * If user clicks "Da" for "Da li je dete izmereno" additional text boxes "Težina, g", "Visina, cm" are displayed as shown on [this mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/417451991)
 * If user clicks "Da" for "Da li je dete primilo vakcinu?" check boxes on vaccinations are displayed. Each period has its own vaccinations indicated in column D. Each vaccination check box has accordion. When you click on accordion you see "Vise o vakcini i bolestima od kojih stiti" with the link to hardcoded article which ID is indicated in column E. 
-* Check boxes consist of vaccinations a baby hasn't received  in the previous periods "Vakcine iz prethodnog perioda" and vaccinations for the current age period "Vakcine planirane u ...periodu" 
+* Check boxes consist of vaccinations a baby hasn't received  in the previous periods "Vakcine iz prethodnog perioda" and vaccinations for the current age period "Vakcine planirane u ...periodu". If user checks vaccinations here it should be reflected in Vaccination functionality and vice versa. 
 
 When user clicks "Dodajte podsetnik za pregled" it leads him to this screen:
 https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239453
