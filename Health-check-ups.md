@@ -32,9 +32,3 @@ https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239436
 When user clicks "Dodajte podsetnik za pregled" it leads him to this screen: 
 https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239453 
    
-Connection to other features?
-Growth - measurements at doctor should be displayed at this feature **(at regular or additional check-up?)**
-       - measurements at home are not displayed at this feature
-
-
-
