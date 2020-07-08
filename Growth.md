@@ -29,7 +29,7 @@
 - Card 1: Growth description for current period
     - Texts are taken from [here](https://docs.google.com/spreadsheets/d/18Hhd6XCvu7_8TDp4zqyZbMQNE-JY3S8uPY-A-ULA6Zg/edit#gid=0)
     - Texts are hard coded and localized
-    - Which text is shown depends only on baby birth date **(ON THE AGE IN DAYS, SAME TEXT CAN APPEAR EVEN IF NEW DATA ARE ENTERED IF MEASUREMENT HAPPENS BETWEEN GIVEN DAYS. @Aleksandra Jovic PLEASE ONCE AGAIN CHECK WITH AMIR IF GREY AREA IS BETWEEN SD4NEG AND SD4POS AND IF ORANGE IS BETWEEN SD3 AND SD4. IF YOU ARE SURE PLEASE JUST CONFIRM THAT IT IS IT).**
+    - Which text is shown depends only on baby birth date
 - Card 2: Chart - Weight for height
     - Chart data is taken from [here](https://docs.google.com/spreadsheets/d/1y5BX-e_wi4--daURWwYFIBNsIqiDre9ZESgwpnlB-J0/edit#gid=0)
     - Data is different for child gender and age
