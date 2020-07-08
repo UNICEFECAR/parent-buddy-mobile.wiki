@@ -3,8 +3,8 @@ https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/417519069
     - This file should be updated with the following data which will be hardcoded:
         * title of age period (column B)
         * sub-title of age period(column C)
-        * final texts for all scenarios depending on data which user has entered or not
-        * ID of the hardcoded article which appears when user clicks on "Vise o pregledima u ovom periodu". The relevant article should be shown only in accordance with child age tag.
+        
+     - When user clicks on "Vise o pregledima u ovom periodu, show  hardcoded article which ID is indicated in column H. The relevant article should be shown only in accordance with child age tag.
 * There are two types of check-ups: regular and additional
    - Current age has two cards for user to fill in: regular and additional check-up. Both cards are active only during current age period. 
    - There is only **one **regular check-up during one age period. It should be named "Sledeći redovni pregled"
