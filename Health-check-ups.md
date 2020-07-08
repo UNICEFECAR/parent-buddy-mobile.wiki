@@ -1,22 +1,26 @@
 ## Resources
 [Interpretation texts](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
     - This file should be updated with the following data which will be hardcoded:
-        * title of age period (column B)
-        * sub-title of age period(column C)
-        * ID to hardcoded article about vaccination (column E)
+* title of age period (column B)
+* sub-title of age period(column C)
+* ID to hardcoded article about vaccination (column E)
   
-## Main screen: https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/417519069      
-  - When user clicks on "Vise o pregledima u ovom periodu, show  hardcoded article which ID is indicated in column H. The relevant article should be shown only in accordance with child age tag.  
-* There are two types of check-ups: regular and additional
+## Main screen: 
+[Mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/417519069) 
+* Show all age periods as indicated in the file with Interpretation texts
+* All data collected from previous regular and additional health check-ups (date of check-up, vaccinations, weight and height, doctor's advice/comment) is reflected at this screen 
+*  At this mock-up child is 17-24 months old. All health check-ups for the previous age periods should be shown marked with green checkmark as on the mockup of this screen if user has filled in mandatory fields in the health [check-up screen](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239437). He can say "yes" or "no" and it will mean that mandatory field has been filled in.
+* If he said "yes" but hasn't entered required data in additional text boxes "Težina, g", "Visina, cm" and/or check boxes on vaccinations, he has no ability to change these fields in the future. Such health check-up cards should be marked with blue exclamation mark as shown on the mockup. 
+* All future periods should have no mark next to them/
+* When user clicks on "Vise o pregledima u ovom periodu, show  hardcoded article which ID is indicated in column H. The relevant article should be shown only in accordance with child age tag.  
+* User can not change data in previous age periods, but user can read hardcoded articles for all age periods.
+
+## There are two types of check-ups: regular and additional
    - Current age has two cards for user to fill in: regular and additional check-up. Both cards are active only during current age period. 
    - There is only **one **regular check-up during one age period. It should be named "Sledeći redovni pregled"
    - There can be unlimited number of additional check-ups named "Vanredni lekarski pregled". That is why this card should be always available. If user fills it in, another card appears.
-*  At this mock-up child is 17-24 months old. All health check-ups for the previous age periods should be shown marked with green checkmark as on the mockup if user has filled in mandatory fields in the health [check-up screen](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239437). He can say "yes" or "no" and it will mean that mandatory field has been filled in.
-* If he said "yes" but hasn't entered required data in additional text boxes "Težina, g", "Visina, cm" and/or check boxes on vaccinations, he has no ability to change these fields in the future. Such health check-up cards should be marked with blue exclamation mark as shown on the mockup. 
-* User can not change data in previous age periods, but user can read related articles for all age periods.
-* All data collected from previous regular and additional health check-ups (date of check-up, vaccinations, weight and height, doctor's advice/comment) is reflected at this screen 
 
-**Card "Sledeci redovni pregled"**
+## **Card "Sledeci redovni pregled"**
 When user clicks "Upišite podatke sa pregleda" it leads him to this screen:
 https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239435
 * All fields except doctor's advice/comment are mandatory
@@ -27,7 +31,7 @@ https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239435
 When user clicks "Dodajte podsetnik za pregled" it leads him to this screen:
 https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239453
 
-**Card "Vanredni lekarski pregled"** (should be always available for the current age period)
+## Card "Vanredni lekarski pregled"(should be always available for the current age period)
 When user clicks "Upišite podatke sa pregleda" it leads him to this screen:
 https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239436
     - The same logics applies as with regular health check-up
