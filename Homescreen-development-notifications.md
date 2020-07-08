@@ -1,6 +1,6 @@
 - [Mockup](https://invis.io/GBUJ3D6CV3E#/390239857_Home_Stranica_-_Razvojni_Doga-aji)
 - Show only if birthdays is entered
-    - Show message: "Gvozden//appropriate child's name uskoro puni 3 meseca"
+    - Show message: "Gvozden/appropriate child's name uskoro puni 3 meseca"
     - Show this message 10 days before Gvozden has 3 months 
     - Show button "Ažurirajte podatke o razvoju deteta" 10 days before Gvozden has 3 months in case user hasn't marked all milestones for the previous development periods
         - When this button is clicked it opens main development screen 
