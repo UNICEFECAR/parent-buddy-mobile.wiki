@@ -1,9 +1,7 @@
 ## Resources
 [Interpretation texts](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
-    - This file should be updated with the following data which will be hardcoded:
-* title of age period (column B)
-* sub-title of age period(column C)
-* ID to hardcoded article about vaccination (column E)
+  
+## Checkups homescreen messages
   
 ## Main screen: 
 [Mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/417519069) 
