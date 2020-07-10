@@ -11,7 +11,7 @@
     -  [Homescreen check-ups and vaccination notifications](https://github.com/byteout/halo-beba/wiki/Homescreen-check-ups-and-vaccination-notifications)
     - [Notification about upcoming Birthday](https://github.com/byteout/halo-beba/wiki/Notification-about-upcoming-Birthday) 
     - [Homescreen checkup reminder](https://github.com/byteout/halo-beba/wiki/Homescreen-checkup-reminder) 
-    - [Homescreen measurement notifications](https://github.com/byteout/halo-beba/wiki/Homescreen-measurement-notifications)
+    - [Homescreen measurement messages (Growth)](https://github.com/byteout/halo-beba/wiki/Homescreen-measurement-notifications-(Growth))
 - Development diary
     - [Growth](https://github.com/byteout/halo-beba/wiki/Growth)
     - [Development](https://github.com/byteout/halo-beba/wiki/Development)
