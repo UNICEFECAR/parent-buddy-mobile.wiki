@@ -2,10 +2,10 @@
 - General
     - [Roadmap](https://github.com/byteout/halo-beba/wiki/Project-Roadmap)
 - Home screen
-    - [Home screen messages](https://github.com/byteout/halo-beba/wiki/Homescreen-messages)
     - [Articles](https://github.com/byteout/halo-beba/wiki/Homescreen-articles)
-- Home screen notifications
-    - [All notifications](https://github.com/byteout/halo-beba/wiki/All-notifications)
+- Home screen messages
+    - [All messages](https://github.com/byteout/halo-beba/wiki/All-notifications)
+    - [Daily homescreen messages](https://github.com/byteout/halo-beba/wiki/Daily-homescreen-messages) 
     - [Homescreen Enter Birthday messages](https://github.com/byteout/halo-beba/wiki/HomeMessages-to-show-%22Enter-birthday%22-message) 
     - [Homescreen development messages (Development)](https://github.com/byteout/halo-beba/wiki/Homescreen-development-messages-(Development))
     -  [Homescreen check-ups and vaccination notifications](https://github.com/byteout/halo-beba/wiki/Homescreen-check-ups-and-vaccination-notifications)
