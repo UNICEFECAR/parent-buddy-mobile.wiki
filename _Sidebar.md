@@ -4,7 +4,7 @@
 - Home screen
     - [Articles](https://github.com/byteout/halo-beba/wiki/Homescreen-articles)
 - Home screen messages
-    - [All messages](https://github.com/byteout/halo-beba/wiki/All-notifications)
+    - [All home messages](https://github.com/byteout/halo-beba/wiki/All-home-messages)
     - [Daily homescreen messages](https://github.com/byteout/halo-beba/wiki/Daily-homescreen-messages) 
     - [Homescreen Enter Birthday messages](https://github.com/byteout/halo-beba/wiki/HomeMessages-to-show-%22Enter-birthday%22-message) 
     - [Homescreen development messages (Development)](https://github.com/byteout/halo-beba/wiki/Homescreen-development-messages-(Development))
