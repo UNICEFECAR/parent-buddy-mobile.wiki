@@ -1,6 +1,6 @@
 Mockup
 https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390238732_Home_Stranica_-_Prvi_Bebini_Podaci
 
-Notification "Dodajte podatke o bebibom rodjenju" is shown on the homescreen till user enters birthday
+Message "(Child's name) sada ima svoj profil! Unesite podatke sa bebinog rođenja da biste videli tekstove koji su prilagođeni vašoj bebi" and button "Dodajte podatke o bebibom rodjenju" are shown on the homescreen till user enters birthday
 
-It leads to this screen: https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390238733
+Button "Dodajte podatke o bebibom rodjenju" leads to this screen: https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390238733
