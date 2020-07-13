@@ -1,10 +1,12 @@
 
-## Homescreen checkup reminder:
+## Plan visit to a doctor:
 
 * Show “Planirajte posetu doktoru u ovom mesecu” and button “Dodajte podsetnik za pregled” during the period indicated in column I of [this file](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)  
 * When user enters data in [Health Check-up reminder screen for Redovni pregled](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239453) for the current age period indicated in column A of [this file](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)  or enters data in [Redovni lekarski pregled](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239437) for the current age period indicated in column A of [this file](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing), the home message disappears.
 
-* When user clicks on "Dodajte podsetnik za pregled" it leads him to Checkup reminder screen: https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390238952
+## Checkup reminder
+
+* When user clicks on "Dodajte podsetnik za pregled" it leads him to the screen Podsetnik za redovni lekarski pregled ([mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239453)) 
 
 * When user has entered the checkup data, this screen is shown: 
 https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390238953
@@ -16,7 +18,13 @@ https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390238953
 
 * Home message "Sutra u (vreme pregleda) imate zakazan pregled" is changed to "Danas u (vreme pregleda) imate zakazan pregled" ([mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390238955)) **on the day** of checkup 
 
-* If user wants to change date and time of the checkup, he clicks on "Promenite datum i vreme pregleda" It leads him to checkup reminder screen
+* If user wants to change date and time of the checkup, he clicks on "Promenite datum i vreme pregleda" It leads him to the specific checkup reminder screen
+
+* If user set up a reminder for Vanredni lekarski pregled at the main screen of Health Checkups ([mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/417519069)) show this reminder as home message too.
+
+* If there are more than one health checkup reminder first show home message for the earliest health checkup. When the day of this health checkup is over, show home message for the next health checkup. 
+
+## Enter data after a health checkup 
 
 * **On the day** and when date and time of checkup has passed the home message changes to "Danas ste imali zakazan pregled. Ukoliko ste bili na pregledu, upišite podatke"  https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390238956
     - Button "Upišite podatke sa pregleda" which leads to ....screen??
