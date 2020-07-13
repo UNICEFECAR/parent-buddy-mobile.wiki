@@ -3,7 +3,7 @@ User is able to hide and expand all home messages as all of them are part of one
 
 Homemessages are described below:
 
-*[Daily homescreen messages](https://github.com/byteout/halo-beba/wiki/Daily-homescreen-messages) 
+* [Daily homescreen messages](https://github.com/byteout/halo-beba/wiki/Daily-homescreen-messages) 
 * [Homescreen Enter Birthday messages](https://github.com/byteout/halo-beba/wiki/HomeMessages-to-show-%22Enter-birthday%22-message) 
 * [Homemessage about upcoming Birthday](https://github.com/byteout/halo-beba/wiki/Homemessage-about-upcoming-Birthday) 
 * [Homescreen measurement messages (Growth)](https://github.com/byteout/halo-beba/wiki/Homescreen-measurement-notifications-(Growth))
