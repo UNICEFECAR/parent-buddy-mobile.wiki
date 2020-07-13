@@ -26,15 +26,14 @@ https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390238953
 ## Enter data after a health checkup 
 
 * **On the day** and when date and time of checkup has passed the home message changes to "Danas ste imali zakazan pregled. Ukoliko ste bili na pregledu, upišite podatke"  https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390238956
-    - Button "Upišite podatke sa pregleda" which leads to ....screen??
-    - "Dodajte novi podsetnik ako je pregled pomeren" which leads to Checkup reminder screen: https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390238952
+    - Button "Upišite podatke sa pregleda" leads to [Redovni lekarski pregled](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239437) for the current age period indicated in column A of [this file](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
+    - "Dodajte novi podsetnik ako je pregled pomeren" leads to [Health Check-up reminder screen for Redovni pregled](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239453) for the current age period indicated in column A of [this file](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing) 
 
 * **The next day** when date and time of checkup has passed the home message changes to "Juče ste imali zakazan pregled. Ukoliko ste bili na pregledu, upišite podatke"  https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390238957
-    - Button "Upišite podatke sa pregleda" which leads to ....screen??
-    - "Dodajte novi podsetnik ako je pregled pomeren" which leads to Checkup reminder screen: https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390238952
+    - Button "Upišite podatke sa pregleda" leads to the same screen as described above
+    - "Dodajte novi podsetnik ako je pregled pomeren" leads to the same screen as described above
 
 * Till when ??? the home message "Imali ste zakazan pregled u (dan pregleda)(datum pregleda). Ukoliko ste bili na pregledu, upišite podatke"  https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390238958
-    - Button "Upišite podatke sa pregleda" which leads to ....screen??
-    - "Dodajte novi podsetnik ako je pregled pomeren" which leads to Checkup reminder screen: https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390238952
+    - Button "Upišite podatke sa pregleda" leads to the same screen as described above
+    - "Dodajte novi podsetnik ako je pregled pomeren" the same screen as described above
 
-* Which screens should show the message about vaccination which a child should receive? How do we know which vaccination? Does it depend on child birth date? When the home message starts and expires? The message is "U ovom vremenskom periodu dete dobija...vakcinu"
