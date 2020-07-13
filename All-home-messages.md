@@ -8,5 +8,5 @@ Homemessages are described below:
 * [Homemessage about upcoming Birthday](https://github.com/byteout/halo-beba/wiki/Homemessage-about-upcoming-Birthday) 
 * [Homescreen measurement messages (Growth)](https://github.com/byteout/halo-beba/wiki/Homescreen-measurement-notifications-(Growth))
 * [Homescreen development messages (Development)](https://github.com/byteout/halo-beba/wiki/Homescreen-development-messages-(Development))
-* [Homescreen check-ups and vaccination messages](https://github.com/byteout/halo-beba/wiki/Homescreen-check-ups-and-vaccination-messages)
+* [Homescreen vaccination messages](https://github.com/byteout/halo-beba/wiki/Homescreen-vaccination-messages)
 * [Homescreen checkup reminder](https://github.com/byteout/halo-beba/wiki/Homescreen-checkup-reminder) 
