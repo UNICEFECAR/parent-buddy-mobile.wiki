@@ -8,7 +8,7 @@
 
 * When user clicks on "Dodajte podsetnik za pregled" it leads him to the screen Podsetnik za redovni lekarski pregled ([mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239453)) 
 
-* When user has entered the checkup data, this screen is shown: 
+* When user has entered the checkup data in the screen Podsetnik za redovni lekarski pregled, this screen is shown: 
 https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390238953   
 
 * Home message "U (dan pregleda)(datum pregleda)(vreme pregleda) imate zakazan pregled" ([mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390238953) is shown from the moment user has entered the data about the health checkup **till the day** of the health checkup. 
