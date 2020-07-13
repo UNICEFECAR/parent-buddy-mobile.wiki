@@ -1,6 +1,10 @@
 
 User is able to hide and expand all home messages as all of them are part of one "Home messages card".
 
+User can unhide home messages card anytime when he clicks "Unhide".
+
+User sees home message card each time a new home message appears. It will actually happen everyday with a new Daily home message.
+
 Homemessages are described below:
 
 * [Daily homescreen messages](https://github.com/byteout/halo-beba/wiki/Daily-homescreen-messages) 
