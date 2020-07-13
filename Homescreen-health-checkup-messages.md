@@ -13,7 +13,7 @@ https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390238953
 
 * Home message "U (dan pregleda)(datum pregleda)(vreme pregleda) imate zakazan pregled" ([mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390238953) is shown from the moment user has entered the data about the health checkup **till the day** of the health checkup. 
 
-* If user wants to change date and time of the checkup, he clicks on "Promenite datum i vreme pregleda" It leads him to the specific checkup reminder screen
+* If user wants to change date and time of the checkup, he clicks on "Promenite datum i vreme pregleda" It leads him to the checkup reminder screen he filled for this health checkup before
 
 * If user set up a reminder for Vanredni lekarski pregled at the main screen of Health Checkups ([mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/417519069)) show this reminder as home message too.
 
