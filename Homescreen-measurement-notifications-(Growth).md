@@ -10,7 +10,7 @@ If user hasn’t entered baby birth data till 24th day from baby’s birth, show
 * If user hasn’t entered measurements for the next age period (1 month) between 31 and 54 days, show from 55th day till 70th day: 
 - ”Podaci o merama deteta nisu ažurirani" (ignore text on mockup) 
 - Button "Ažurirajte podatke o merama deteta”
-*If user has entered baby birth data in the meanwhile (between 31 and 54 days), change message ”Podaci o merama deteta nisu ažurirani” to ”Podaci o merama deteta su ažurirani” and don’t show button "Ažurirajte podatke o merama deteta”
+* If user has entered baby birth data in the meanwhile (between 31 and 54 days), change message ”Podaci o merama deteta nisu ažurirani” to ”Podaci o merama deteta su ažurirani” and don’t show button "Ažurirajte podatke o merama deteta”
 
 ## All age periods
 * Follow column F in [this document (sheet Notifikacije za rast - Promenjeno)](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit?usp=sharing)  for dates when ”Podaci o merama deteta nisu ažurirani”  and button "Ažurirajte podatke o merama deteta” should be shown
