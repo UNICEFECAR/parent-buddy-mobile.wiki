@@ -15,6 +15,7 @@ If user hasn’t entered baby birth data till 24th day from baby’s birth, show
 * If user still hasn't entered baby birth data on 55th day stop showing homemessage and show "Podaci o merenju nisu uneti" at main Health Checkup screen [main Health Checkup screen](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/417519069) in Redovan lekarski pregled card of this age period. 
 
 ## All age periods if user has entered measurements for the previous age period
+[Mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390238738)
 * Follow column B in [this document (sheet Notifikacije za rast)](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit?usp=sharing) 
 to see what is the timeframe of each age period
 * Follow column C for dates when ”Podaci o merama deteta su ažurirani” should be shown
@@ -22,6 +23,7 @@ to see what is the timeframe of each age period
 * Show one of the messages from column F according to results of growth chart as reflected in column E. This message is shown at the same row with the message "Podaci o merama deteta su ažurirani" 
 
 ## All age periods if user has NOT entered measurements for the previous age period
+[Mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390238739)
 * Follow column G in [this document (sheet Notifikacije za rast)](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit?usp=sharing)
 for dates when ”Podaci o merama deteta nisu ažurirani”  and button "Ažurirajte podatke o merama deteta” should be shown
 * Follow column D to see if user has entered measurements for the previous age period on time or not 
