@@ -17,7 +17,9 @@
 * Start with heading "Vakcinacije"
 * Show cards for all age periods indicated in column A of [this document (sheet Imunizacija)](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
     - Age periods and names of vaccinations will differ from country to country (do not hardcode them?)
-    - Age period has title indicted in column B of [this document (sheet Imunizacija)](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
+    - Age period has title indicted in column B of [this document (sheet Imunizacija)]
+(https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
+    - Every card begins with subtitle "Dete je primilo vakcinu" (ignore texts "Da li je dete vakcinisano?" i "Predstojeca vakcinacija" on mockup)
     - Show list of vaccinations for each period as indicated in column C of [this document (sheet Imunizacija)](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
     - Below each vaccination show "Više o vakcini i bolestima od kojih štiti"
          - It opens a hard coded article id indicated in column D of [this document (sheet Imunizacija)](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
@@ -25,7 +27,10 @@
     - Show buttons "Upišite podatke sa vakcinacije" and "Dodajte podsetnik za posetu lekara" for the current age period (as in development???) or from the current age period and all future periods as shown on mockup??
     - Button "Upisite podatke sa vakcinacije" leads to [Redovni lekarski pregled screen](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239435). If user has already entered data in Redovni lekarski pregled for this period in Health Check-ups, it should lead to [Vanredni lekarski pregled screen](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239436). 
     - "Dodajte podsetnik za vakcinaciju" leads to [Podsetnik za redovni lekarski pregled screen](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239453). If user has already entered data in Redovni lekarski pregled for this period in Health Check-ups, it should lead to [Podsetnik za Vanredni lekarski pregled screen](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/422778387).
-    - Show checked vaccinations from Health checkups functionality
+
+
+
+    - If user has already checked vaccinations from Health checkups functionality
 
 Data from Health checks reflects in Vaccinations
 
