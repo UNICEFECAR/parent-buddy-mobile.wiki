@@ -18,8 +18,8 @@ If user hasn’t entered baby birth data till 24th day from baby’s birth, show
 * Show one of the messages from column E according to results of growth chart as reflected in column D. This message is shown at the same row with the message "Podaci o merama deteta su ažurirani" 
 
 ## All age periods if user has NOT entered measurements for the previous age period
-* Follow column F in [this document (sheet Notifikacije za rast - Promenjeno)]
-(https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit?usp=sharing)  for dates when ”Podaci o merama deteta nisu ažurirani”  and button "Ažurirajte podatke o merama deteta” should be shown
+* Follow column F in [this document (sheet Notifikacije za rast - Promenjeno](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit?usp=sharing)
+ for dates when ”Podaci o merama deteta nisu ažurirani”  and button "Ažurirajte podatke o merama deteta” should be shown
 * Follow column C to see if user has entered measurements for the previous age period on time or not 
 * Button "Ažurirajte podatke o merama deteta” leads to the [main Growth screen](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/420169349)
 
