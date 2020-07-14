@@ -13,14 +13,14 @@ If user hasn’t entered baby birth data till 24th day from baby’s birth, show
 * If user has entered baby birth data in the meanwhile (between 31 and 54 days) for the period 31-60 days (column B), change message ”Podaci o merama deteta nisu ažurirani” to ”Podaci o merama deteta su ažurirani” and don’t show button "Ažurirajte podatke o merama deteta”
 
 ## All age periods if user has entered measurements for the previous age period
-* Follow column B in [this document (sheet Notifikacije za rast - Promenjeno)](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit?usp=sharing) 
+* Follow column B in [this document (sheet Notifikacije za rast)](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit?usp=sharing) 
 to see which what is the timeframe of each age period
 * Follow column C for dates when ”Podaci o merama deteta su ažurirani” should be shown
 * Follow column D to see if user has entered measurements for the previous age period on time or not 
 * Show one of the messages from column F according to results of growth chart as reflected in column E. This message is shown at the same row with the message "Podaci o merama deteta su ažurirani" 
 
 ## All age periods if user has NOT entered measurements for the previous age period
-* Follow column G in [this document (sheet Notifikacije za rast - Promenjeno](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit?usp=sharing)
+* Follow column G in [this document (sheet Notifikacije za rast)](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit?usp=sharing)
 for dates when ”Podaci o merama deteta nisu ažurirani”  and button "Ažurirajte podatke o merama deteta” should be shown
 * Follow column D to see if user has entered measurements for the previous age period on time or not 
 * Button "Ažurirajte podatke o merama deteta” leads to the [main Growth screen](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/420169349)
