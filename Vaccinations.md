@@ -23,8 +23,8 @@
          - It opens a hard coded article id indicated in column D of [this document (sheet Imunizacija)](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
     - **All age periods have no exclamation or check mark next to them like at the last card (17-24 months) **
     - Show buttons "Upišite podatke sa vakcinacije" and "Dodajte podsetnik za posetu lekara" for the current age period (as in development???) or from the current age period and all future periods as shown on mockup??
-Does Upisite podatke sa vakcinacije lead to Redovni pregled screen. If user closed card Redovni pregled for this period in Health Check-ups, it should lead to Vanredni screen. 
-Dodajte podsetnik za vakcinaciju lead to Podsetik za redovni or Podsetnik za Vanredni pregled.
+    - Button "Upisite podatke sa vakcinacije" leads to [Redovni lekarski pregled screen](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239435). If user has already entered data in Redovni lekarski pregled for this period in Health Check-ups, it should lead to [Vanredni lekarski pregled screen](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239436). 
+    - "Dodajte podsetnik za vakcinaciju" leads to [Podsetnik za redovni lekarski pregled screen](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239453). If user has already entered data in Redovni lekarski pregled for this period in Health Check-ups, it should lead to [Podsetnik za Vanredni lekarski pregled screen](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/422778387).
     - Show checked vaccinations from Health checkups functionality
 
 Data from Health checks reflects in Vaccinations
