@@ -4,7 +4,7 @@
 If user hasn’t entered baby birth data till 24th day from baby’s birth, show from 25th till 40th day:
 - ”Podaci o merama deteta nisu ažurirani" (ignore text on mockup) 
 - Button "Ažurirajte podatke o merama deteta”
-* If user has entered baby birth data in the meanwhile (between 25 and 40 days), change message ”Podaci o merama deteta nisu ažurirani” to ”Podaci o merama deteta su ažurirani” and don’t show button "Ažurirajte podatke o merama deteta”
+* If user has entered baby birth data in the meanwhile (between 25 and 40 days) for 0-30 days (column ...), change message ”Podaci o merama deteta nisu ažurirani” to ”Podaci o merama deteta su ažurirani” and don’t show button "Ažurirajte podatke o merama deteta”
 
 ## Baby's data when he/she is 1 month old 
 * If user hasn’t entered measurements for the next age period (1 month) between 31 and 54 days, show from 55th day till 70th day: 
