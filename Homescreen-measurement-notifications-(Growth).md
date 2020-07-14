@@ -14,7 +14,7 @@ If user hasn’t entered baby birth data till 24th day from baby’s birth, show
 
 ## All age periods if user has entered measurements for the previous age period
 * Follow column B in [this document (sheet Notifikacije za rast)](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit?usp=sharing) 
-to see which what is the timeframe of each age period
+to see what is the timeframe of each age period
 * Follow column C for dates when ”Podaci o merama deteta su ažurirani” should be shown
 * Follow column D to see if user has entered measurements for the previous age period on time or not 
 * Show one of the messages from column F according to results of growth chart as reflected in column E. This message is shown at the same row with the message "Podaci o merama deteta su ažurirani" 
