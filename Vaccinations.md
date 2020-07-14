@@ -16,7 +16,8 @@
 ## Main vaccination screen: Birthday is entered
 * [Mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/417911789) 
 * Start with heading "Vakcinacije"
-* Show cards for all age periods indicated in column A of[this document (sheet Imunizacija)](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)  - Age periods and names of vaccinations will differ from country to country (do not hardcode them?)
+* Show cards for all age periods indicated in column A of([this document (sheet Imunizacija)](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing) 
+    - Age periods and names of vaccinations will differ from country to country (do not hardcode them?)
     - Age period has title indicted in column B of [this document (sheet Imunizacija)]
 (https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
     - Every card begins with subtitle "Vakcina" (ignore texts "Da li je dete vakcinisano?" i "Predstojeca vakcinacija" on mockup)
