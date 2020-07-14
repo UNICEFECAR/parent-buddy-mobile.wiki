@@ -1,7 +1,19 @@
-- User has already entered child gender/name during onboarding
-- Until user enters baby birth data, [notify him to enter it](https://invis.io/GBUJ3D6CV3E#/390238732_Home_Stranica_-_Prvi_Bebini_Podaci) on the home screen. Ignore text on the mockup, use this one: "Unesite podatke sa bebinog rođenja da biste videli tekstove koji su prilagođeni vašoj bebi"
--  When child's measurements are not updated ([mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390238739)), show "Podaci o merama deteta nisu ažurirani" (ignore text on mockup) and button "Ažurirajte podatke o merama deteta" during a child's age shown in column F in [this document (sheet Notifikacije za rast)](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit#gid=404259616)
-   - Button "Ažurirajte podatke o merama deteta" leads to the [main Growth screen](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/420169349)
-- When child's measurements are updated ([mockup] (https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390238738)) and we know that they are updated if user entered measurement data during period indicated in column C, show "Podaci o merama deteta su ažurirani" during a child's age shown in column B in [this document(sheet Notifikacije za rast)](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit#gid=404259616)
-- Once data is updated, show one of the messages from column E according to results of growth chart as reflected in column D. Show one of these messages during a child's age shown in column B.
+## Baby's birth data
+* User has already entered child gender/name during onboarding
+* Until user enters baby birth data, notify him to enter it on the home screen. Ignore text on the mockup, use this one: "Unesite podatke sa bebinog rođenja da biste videli tekstove koji su prilagođeni vašoj bebi”
+If user hasn’t entered baby birth data till 24th day from baby’s birth, show from 25th till 40th day:
+- ”Podaci o merama deteta nisu ažurirani" (ignore text on mockup) 
+- Button "Ažurirajte podatke o merama deteta”
+* If user has entered baby birth data in the meanwhile (between 25 and 40 days), change message ”Podaci o merama deteta nisu ažurirani” to ”Podaci o merama deteta su ažurirani” and don’t show button "Ažurirajte podatke o merama deteta”
+
+## Baby's data when he/she is 1 month old 
+* If user hasn’t entered measurements for the next age period (1 month) between 31 and 54 days, show from 55th day till 70th day: 
+- ”Podaci o merama deteta nisu ažurirani" (ignore text on mockup) 
+- Button "Ažurirajte podatke o merama deteta”
+*If user has entered baby birth data in the meanwhile (between 31 and 54 days), change message ”Podaci o merama deteta nisu ažurirani” to ”Podaci o merama deteta su ažurirani” and don’t show button "Ažurirajte podatke o merama deteta”
+
+## All age periods
+* Follow column F in [this document (sheet Notifikacije za rast - Promenjeno)](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit?usp=sharing)  for dates when ”Podaci o merama deteta nisu ažurirani”  and button "Ažurirajte podatke o merama deteta” should be shown
+* Button "Ažurirajte podatke o merama deteta” leads to the [main Growth screen](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/420169349)
+* When user has entered measurements for the previous age period  on time (column C),  show one of the messages from column E according to results of growth chart as reflected in column D. This message is shown at the same row with the message "Podaci o merama deteta su ažurirani" during a child's age shown in column B in this [this document (sheet Notifikacije za rast - Promenjeno)](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit?usp=sharing) 
 
