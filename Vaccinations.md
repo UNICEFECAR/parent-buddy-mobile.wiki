@@ -22,7 +22,7 @@
     - Below each vaccination show "Više o vakcini i bolestima od kojih štiti"
          - It opens a hard coded article id indicated in column D of [this document (sheet Imunizacija)](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
     - **All age periods have no exclamation or check mark next to them like at the last card (17-24 months) **
-    - Show button "Upišite podatke sa vakcinacije" wand "Dodajte podsetnik za posetu lekara"
+    - Show buttons "Upišite podatke sa vakcinacije" and "Dodajte podsetnik za posetu lekara" for the current age period (as in development???) or from the current age period and all future periods as shown on mockup??
 Does Upisite podatke sa vakcinacije lead to Redovni pregled screen. If user closed card Redovni pregled for this period in Health Check-ups, it should lead to Vanredni screen. 
 Dodajte podsetnik za vakcinaciju lead to Podsetik za redovni or Podsetnik za Vanredni pregled.
     - Show checked vaccinations from Health checkups functionality
