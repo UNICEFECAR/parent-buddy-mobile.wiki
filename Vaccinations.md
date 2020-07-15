@@ -30,7 +30,7 @@
      - show buttons "Upišite podatke sa vakcinacije" and "Dodajte podsetnik za posetu lekara"  until all vaccinations are checked as received. 
     - Button "Upisite podatke sa vakcinacije" leads to [Redovni lekarski pregled screen](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239435). If user has already entered data in Redovni lekarski pregled for this period in Health Check-ups, it should lead to [Vanredni lekarski pregled screen](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239436). 
     - "Dodajte podsetnik za vakcinaciju" leads to [Podsetnik za redovni lekarski pregled screen](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239453). If user has already entered data in Redovni lekarski pregled for this period in Health Check-ups, it should lead to [Podsetnik za Vanredni lekarski pregled screen](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/422778387).
-    - If user has already entered data for vaccinations in Health checkups functionality, show them with green green check mark and show date when the vaccination was received. 
+    - If user has already entered data for vaccinations in Health checkups functionality, show them with green green check mark and show date when the vaccinations were received. 
 
 Data from Health checks reflects in Vaccinations
 
