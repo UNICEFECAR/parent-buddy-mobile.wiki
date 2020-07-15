@@ -5,7 +5,7 @@
 * Start with heading "Vakcinacije"
 * Show cards for all age periods indicated in column A of [this document (sheet Imunizacija)](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
     - Age periods and names of vaccinations will differ from country to country (do not hardcode them?)
-    - Age period has title indicted in column B of [this document (sheet Imunizacija)](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
+    - Age period has title indicated in column B of [this document (sheet Imunizacija)](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
     - Every card begins with subtitle "Vakcine" (ignore texts "Da li je dete vakcinisano?" i "Predstojeca vakcinacija" on mockup)
     - Show list of vaccinations for each period as indicated in column C of [this document (sheet Imunizacija)](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
     - Below each vaccination show "Više o vakcini i bolestima od kojih štiti"
