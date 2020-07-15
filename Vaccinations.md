@@ -27,6 +27,7 @@
     - Below each vaccination show "Više o vakcini i bolestima od kojih štiti"
          - It opens a hard coded article id indicated in column D 
 
+* Current age period starts on the day indicated in column E. 
 * Show additionally at the card of the current age period:
      - Red exclamation mark next to the name of age period. It changes to green check mark when all vaccinations from current age period are marked as received
      - Red exclamation mark next to vaccinations for which data at Redovni lekarski pregled screen or Vanredni lekarski pregled screen was not entered. When data for a vaccination is entered change red exclamation mark to green check mark and show date when the vaccination was received. 
