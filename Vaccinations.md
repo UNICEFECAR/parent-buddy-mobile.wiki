@@ -24,7 +24,7 @@
     - Below each vaccination show "Više o vakcini i bolestima od kojih štiti"
          - It opens a hard coded article id indicated in column D of [this document (sheet Imunizacija)](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
 
-* Show at the card for the current age period:
+* Show additionally at the card for the current age period:
      - red exclamation mark next to the name of age period. It changes to green check mark when all vaccinations from current age period are marked as received
      - red exclamation mark next to vaccinations for which data at Redovni lekarski pregled screen or Vanredni lekarski pregled screen was not entered. When data for a vaccination is entered change red exclamation mark to green check mark and show date when the vaccination was received. 
      - show buttons "Upišite podatke sa vakcinacije" and "Dodajte podsetnik za posetu lekara"  until all vaccinations are checked as received. 
