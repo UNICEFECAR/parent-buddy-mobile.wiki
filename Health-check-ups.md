@@ -1,6 +1,8 @@
 ## Resources
-[Interpretation texts](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
-  
+* [Mock-ups](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239427)
+* Interpretation texts in Serbian:  sheet Lekarski pregledi in [online doc](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
+* Interpretation texts in English: sheet Health Checkups - English in [online doc](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
+
 ## Homescreen health checkup messages
 
 [Homescreen health checkup messages](https://github.com/byteout/halo-beba/wiki/Homescreen-health-checkup-messages)
