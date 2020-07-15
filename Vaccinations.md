@@ -44,6 +44,9 @@
    - have no marks
    - user can read about future vaccinations through "Više o vakcini i bolestima od kojih štiti"
 
-
-Notifications:
-Should vaccination notification consist of vaccination which consists of dozes from one age period?
+## Health checkup screen
+* When user clicked on "Upisite podatke sa vakcinacije" at the main vaccination screen it leaded him to [Redovni lekarski pregled screen](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239435). If user has already entered data in Redovni lekarski pregled for this period in Health Check-ups, it should lead to [Vanredni lekarski pregled screen](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239436).
+* All fields except doctor's advice/comment are mandatory
+* If user clicks "Da" for "Da li je dete izmereno" additional text boxes "Težina, g", "Visina, cm" are displayed as shown on the mockup
+* If user clicks "Da" for "Da li je dete primilo vakcinu?" check boxes on vaccinations are displayed. Each period has its own vaccinations indicated in column C. Each vaccination check box has accordion. When you click on accordion you see "Vise o vakcini i bolestima od kojih stiti" with the link to hardcoded article which ID is indicated in column D.
+* Check boxes consist of vaccinations a baby hasn't received in the previous periods "Vakcine iz prethodnog perioda" and vaccinations for the current age period "Vakcine planirane u ...periodu". If user checks vaccinations here it should be reflected in Health checkups functionality and vice versa.
