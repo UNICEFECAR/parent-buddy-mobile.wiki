@@ -25,9 +25,9 @@
          - It opens a hard coded article id indicated in column D of [this document (sheet Imunizacija)](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
 
 * Show additionally at the card of the current age period:
-     - red exclamation mark next to the name of age period. It changes to green check mark when all vaccinations from current age period are marked as received
-     - red exclamation mark next to vaccinations for which data at Redovni lekarski pregled screen or Vanredni lekarski pregled screen was not entered. When data for a vaccination is entered change red exclamation mark to green check mark and show date when the vaccination was received. 
-     - show buttons "Upišite podatke sa vakcinacije" and "Dodajte podsetnik za posetu lekara"  until all vaccinations are checked as received. 
+     - Red exclamation mark next to the name of age period. It changes to green check mark when all vaccinations from current age period are marked as received
+     - Red exclamation mark next to vaccinations for which data at Redovni lekarski pregled screen or Vanredni lekarski pregled screen was not entered. When data for a vaccination is entered change red exclamation mark to green check mark and show date when the vaccination was received. 
+     - Show buttons "Upišite podatke sa vakcinacije" and "Dodajte podsetnik za posetu lekara"  until all vaccinations are checked as received. 
     - Button "Upisite podatke sa vakcinacije" leads to [Redovni lekarski pregled screen](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239435). If user has already entered data in Redovni lekarski pregled for this period in Health Check-ups, it should lead to [Vanredni lekarski pregled screen](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239436). 
     - "Dodajte podsetnik za vakcinaciju" leads to [Podsetnik za redovni lekarski pregled screen](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239453). If user has already entered data in Redovni lekarski pregled for this period in Health Check-ups, it should lead to [Podsetnik za Vanredni lekarski pregled screen](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/422778387).
     - If user has already entered data for vaccinations in Health checkups functionality, show them with green green check mark and show date when the vaccinations were received. The same screens for data entry (Redovni and Vanredni lekarski pregled) are used in both functionalities.
@@ -38,7 +38,7 @@
    - marked accordingly if data for vaccinations was entered or not 
    - user can read about previous vaccinations through "Više o vakcini i bolestima od kojih štiti"
 
-* Cards of future age periods
+* Cards of future age periods:
    - list all vaccinations for those periods
    - have no buttons to enter data
    - have no marks
