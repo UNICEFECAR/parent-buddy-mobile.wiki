@@ -1,6 +1,10 @@
 IS NOT CONFIRMED YET 
 
-* Show “U ovom vremenskom periodu dete prima…vakcinu” during the period indicated in column F of [this file (sheet Imunizacija)](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit#gid=608316941). List all vaccinations from the list for this period.
+## Resources
+* Interpretation texts in Serbian:  sheet Imunizacija in [online doc](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
+* Interpretation texts in English: sheet Immunization - English in [online doc](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
+
+* Show “U ovom vremenskom periodu dete prima…vakcinu” during the period indicated in column F. List all vaccinations from the list for this period.
 * If homemessage has one vaccination, when user checks box of this vaccination either on Redovni lekarski pregled or Vanredni lekarski pregled or Podaci sa vakcinacije, the home message disappears. 
 * If homemessage has more than one vaccination, when user checks box of one of the vaccinations either on Redovni lekarski pregled or Vanredni lekarski pregled or Podaci sa vakcinacije, the home message disappears, erase this vaccination from the list and leave others untill they are checked.
 * Do we show "Podaci o vakcinacijama su ažurirani" and when?
