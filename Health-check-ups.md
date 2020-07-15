@@ -9,6 +9,7 @@
 [Mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/417519069) 
 * Show all age periods as indicated in the file with Interpretation texts
 * All data collected from previous regular and additional health check-ups (date of check-up, vaccinations, weight and height, doctor's advice/comment) is reflected at this screen 
+    - Ignore text on mockup, show "Dete je primilo vakcine:"
 *  At this mock-up child is 17-24 months old. All health check-ups for the previous age periods should be shown marked with green checkmark as on the mockup of this screen if user has filled in mandatory fields in the health [check-up screen](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239437). He can say "yes" or "no" and it will mean that mandatory field has been filled in.
 * If he said "yes" but hasn't entered required data in additional text boxes "Težina, g", "Visina, cm" and/or check boxes on vaccinations, he has no ability to change these fields in the future. Such health check-up cards should be marked with blue exclamation mark as shown on the mockup. 
 * All future periods should have no mark next to them/
