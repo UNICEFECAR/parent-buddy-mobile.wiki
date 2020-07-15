@@ -1,28 +1,31 @@
-[Mock-ups](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239438)
+## Resources
+* [Mock-ups](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239438)
+* Interpretation texts in Serbian:  sheet Imunizacija in [online doc](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
+* Interpretation texts in English: sheet Immunization - English in [online doc](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
 
 ## Main vaccination screen: No birthday is entered
 * No mockup but use this [Mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/417911789) 
 * Start with heading "Vakcinacije"
-* Show cards for all age periods indicated in column A of [this document (sheet Imunizacija)](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
+* Show cards for all age periods indicated in column A 
     - Age periods and names of vaccinations will differ from country to country (do not hardcode them?)
-    - Age period has title indicated in column B of [this document (sheet Imunizacija)](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
+    - Age period has title indicated in column B 
     - Every card begins with subtitle "Vakcine" (ignore texts "Da li je dete vakcinisano?" i "Predstojeca vakcinacija" on mockup)
-    - Show list of vaccinations for each period as indicated in column C of [this document (sheet Imunizacija)](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
+    - Show list of vaccinations for each period as indicated in column C 
     - Below each vaccination show "Više o vakcini i bolestima od kojih štiti"
-         - It opens a hard coded article id indicated in column D of [this document (sheet Imunizacija)](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
+         - It opens a hard coded article id indicated in column D 
     - All age periods and vaccinations have no exclamation or check mark next to them like at the last card (17-24 months) 
     - Do not show buttons "Upišite podatke sa vakcinacije" and "Dodajte podsetnik za posetu lekara"
 
 ## Main vaccination screen: Birthday is entered
 * [Mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/417911789) 
 * Start with heading "Vakcinacije"
-* Show cards of all age periods indicated in column A of [this document (sheet Imunizacija)](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
+* Show cards of all age periods indicated in column A 
     - Age periods and names of vaccinations will differ from country to country (do not hardcode them?)
-    - Age period has title indicted in column B of [this document (sheet Imunizacija)](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
+    - Age period has title indicted in column B 
     - Every card begins with subtitle "Vakcina" (ignore texts "Da li je dete vakcinisano?" i "Predstojeca vakcinacija" on mockup)
-    - Show list of vaccinations for each period as indicated in column C of [this document (sheet Imunizacija)](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
+    - Show list of vaccinations for each period as indicated in column C 
     - Below each vaccination show "Više o vakcini i bolestima od kojih štiti"
-         - It opens a hard coded article id indicated in column D of [this document (sheet Imunizacija)](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
+         - It opens a hard coded article id indicated in column D 
 
 * Show additionally at the card of the current age period:
      - Red exclamation mark next to the name of age period. It changes to green check mark when all vaccinations from current age period are marked as received
