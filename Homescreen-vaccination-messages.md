@@ -1,12 +1,5 @@
 IS NOT CONFIRMED YET 
 
-This screen explains that there is one notification for both check-ups and vaccinations https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390238740   Is it right?
-
-How do we know when this notification must be shown and when not? 
-When the notification starts and expires? 
-
-What does this notification mean?
-https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390238744
-
-
-Show “U ovom vremenskom periodu dete prima…. vakcinu” during the period indicated in column G of this file. When user checks box of this vaccination either on Redovni lekarski pregled or Vanredni lekarski pregled or Podaci sa vakcinacije, the home message disappears. 
+* Show “U ovom vremenskom periodu dete prima…vakcinu” during the period indicated in column F of [this file (sheet Imunizacija)](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit#gid=608316941). List all vaccinations from the list for this period.
+* If homemessage has one vaccination, when user checks box of this vaccination either on Redovni lekarski pregled or Vanredni lekarski pregled or Podaci sa vakcinacije, the home message disappears. 
+* If homemessage has more than one vaccination, when user checks box of one of the vaccinations either on Redovni lekarski pregled or Vanredni lekarski pregled or Podaci sa vakcinacije, the home message disappears, erase this vaccination from the list and leave others untill they are checked.
