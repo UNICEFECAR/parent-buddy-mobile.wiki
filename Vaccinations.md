@@ -16,7 +16,7 @@
 ## Main vaccination screen: Birthday is entered
 * [Mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/417911789) 
 * Start with heading "Vakcinacije"
-* Show cards for all age periods indicated in column A of [this document (sheet Imunizacija)](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
+* Show cards of all age periods indicated in column A of [this document (sheet Imunizacija)](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
     - Age periods and names of vaccinations will differ from country to country (do not hardcode them?)
     - Age period has title indicted in column B of [this document (sheet Imunizacija)](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
     - Every card begins with subtitle "Vakcina" (ignore texts "Da li je dete vakcinisano?" i "Predstojeca vakcinacija" on mockup)
@@ -24,7 +24,7 @@
     - Below each vaccination show "Više o vakcini i bolestima od kojih štiti"
          - It opens a hard coded article id indicated in column D of [this document (sheet Imunizacija)](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
 
-* Show additionally at the card for the current age period:
+* Show additionally at the card of the current age period:
      - red exclamation mark next to the name of age period. It changes to green check mark when all vaccinations from current age period are marked as received
      - red exclamation mark next to vaccinations for which data at Redovni lekarski pregled screen or Vanredni lekarski pregled screen was not entered. When data for a vaccination is entered change red exclamation mark to green check mark and show date when the vaccination was received. 
      - show buttons "Upišite podatke sa vakcinacije" and "Dodajte podsetnik za posetu lekara"  until all vaccinations are checked as received. 
@@ -32,21 +32,18 @@
     - "Dodajte podsetnik za vakcinaciju" leads to [Podsetnik za redovni lekarski pregled screen](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239453). If user has already entered data in Redovni lekarski pregled for this period in Health Check-ups, it should lead to [Podsetnik za Vanredni lekarski pregled screen](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/422778387).
     - If user has already entered data for vaccinations in Health checkups functionality, show them with green green check mark and show date when the vaccinations were received. 
 
-Data from Health checks reflects in Vaccinations
+* Cards of the previous age periods:
+   - list all vaccinations for those periods including those which were entered through Health checkups functionality
+   - have no buttons to enter data
+   - marked accordingly if data for vaccinations was entered or not 
+   - user can read about previous vaccinations through "Više o vakcini i bolestima od kojih štiti"
 
-Texts should be changed and adapted
+* Cards of future age periods
+   - list all vaccinations for those periods
+   - have no buttons to enter data
+   - have no marks
+   - user can read about future vaccinations through "Više o vakcini i bolestima od kojih štiti"
 
-It will be different for other countries. What is solution not to be harcoded?
-
-
-
-Procitajte vise o vakcini i o bolestima od kojih stiti
-
-
-
-
-Excel:
-Vaccinations repeat from one age period to other
 
 Notifications:
 Should vaccination notification consist of vaccination which consists of dozes from one age period?
