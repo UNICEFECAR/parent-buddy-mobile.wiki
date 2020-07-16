@@ -21,7 +21,7 @@
 ## Main development screen: Birthday is entered
 
 - [Mockup](https://invis.io/GBUJ3D6CV3E#/397935205_Razvojne_Prekretnice_-_Prazno_Stanje_V2)
-- Show button "Popunite upitnik" and blue mark for a card for the current development period until all milestones are checked as completed. Change button "Popunite upitnik" to "Pogledajte upitnik o razvoju deteta" and red exclamation mark to green check mark when user checks all milestones as completed.
+- Show button "Popunite upitnik" and blue mark for a card for the current development period until all milestones are checked as completed. Change button "Popunite upitnik" to "Pogledajte upitnik o razvoju deteta" and blue exclamation mark to green check mark when user checks all milestones as completed.
 - Show button "Pogledajte upitnik o razvoju deteta" and green check mark for previous development periods if all milestones were checked as completed.
 - Show button "Ažurirajte upitnik o razvoju deteta" and red exclamation mark for previous development periods if not all milestones were checked as completed. Change button "Ažurirajte upitnik o razvoju deteta" to "Pogledajte upitnik o razvoju deteta" and red exclamation mark to green check mark when user checks all milestones as completed.
 - Do not show any buttons and any marks for the upcoming development periods.
