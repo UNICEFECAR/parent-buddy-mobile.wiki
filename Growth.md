@@ -8,7 +8,7 @@
 
 ## Home screen messages (CONFIRMED)
 
-[Homescreen measurement messages](https://github.com/byteout/halo-beba/wiki/Homescreen-measurement-notifications-(Growth))
+[Homescreen measurement messages](https://github.com/byteout/halo-beba/wiki/Homescreen-measurement-messages-(Growth))
 
 ## Main growth screen: If user has not entered any growth measurements
 
