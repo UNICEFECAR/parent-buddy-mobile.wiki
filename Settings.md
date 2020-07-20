@@ -6,6 +6,7 @@ he receives:
    - all messages described in DataRecords1, DataRecords2, DataRecords3 
    - getDailyMessage: [Daily homescreen messages](https://github.com/byteout/halo-beba/wiki/Daily-homescreen-messages) 
    - getEnterBirthdayMessages: [Homescreen Enter Birthday messages](https://github.com/byteout/halo-beba/wiki/HomeMessages-to-show-%22Enter-birthday%22-message) 
+* User will not receive none of the homemessages described above if he switches off "Želim da dobijam obaveštenja putem aplikacije"
 * "Želim da dobijam obaveštenja putem e-maila" is not available for now due to absence of email verification
 
 ## DataRecords1
