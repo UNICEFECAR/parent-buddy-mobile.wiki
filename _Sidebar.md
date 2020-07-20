@@ -21,3 +21,4 @@
     - [About Us](https://github.com/byteout/halo-beba/wiki/About-Us)
     - [Two and more children](https://github.com/byteout/halo-beba/wiki/Two-and-more-children)
     - [App analytics](https://github.com/byteout/halo-beba/wiki/App-Analytics)
+    - [Settings](https://github.com/byteout/halo-beba/wiki/Settings)
