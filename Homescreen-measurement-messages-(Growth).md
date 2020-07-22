@@ -8,11 +8,7 @@
     - Ignore name of the button on the mockup, use:
        - Dodajte podatke o rođenju deteta
        - Enter data on child birth
-If user hasn’t entered baby birth data till 24th day from baby’s birth, show from 25th till 40th day:
-   - ”Podaci o merama deteta nisu ažurirani" (ignore text on mockup) 
-   - Button "Ažurirajte podatke o merama deteta”
-* If user has entered baby birth data in the meanwhile (between 25 and 40 days) for the period 0-30 days (column B), change message ”Podaci o merama deteta nisu ažurirani” to ”Podaci o merama deteta su ažurirani” and don’t show button "Ažurirajte podatke o merama deteta”
-* If user still hasn't entered measurements for the period 0-30 days on 41st day stop showing homemessage and show "Podaci o merenju nisu uneti" at main Health Checkup screen [main Health Checkup screen](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/417519069) in Redovan lekarski pregled card of this age period. 
+* If user has entered baby birth data in the meanwhile (between 25 and 40 days) for the period 0-30 days (column B), show ”Podaci o merama deteta su ažurirani” 
 
 ## Baby's data when he/she is 1 month old 
 * If user hasn’t entered measurements for the next age period (1 month:31-60 days) between 31 and 54 days, show from 55th day till 70th day: 
