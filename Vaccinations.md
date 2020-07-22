@@ -9,6 +9,14 @@
 ## Main vaccination screen: No birthday is entered
 * No mockup but use this [Mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/417911789) 
 * Start with heading "Vakcinacije"
+* If date birth is NOT entered, show same message as on [home screen](https://invis.io/GBUJ3D6CV3E#/390238732_Home_Stranica_-_Prvi_Bebini_Podaci) to enter it. 
+   - Ignore text of the message on the mockup, use:
+       - Unesite podatke o rođenju deteta da biste imali uvid u sadržaje i funkcionalnosti aplikacije prilagođene uzrastu.
+       - Enter data on child birth to benefit from the age specific content and app functionalities.
+    - Ignore name of the button on the mockup, use:
+       - Dodajte podatke o rođenju deteta
+       - Enter data on child birth
+    - User can unhide this message and button anytime when he clicks "Unhide". 
 * Show cards for all age periods indicated in column A 
     - Age periods and names of vaccinations will differ from country to country (do not hardcode them?)
     - Age period has title indicated in column B 
