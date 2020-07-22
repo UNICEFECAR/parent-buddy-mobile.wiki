@@ -1,9 +1,13 @@
 ## Baby's birth data
 [Mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390238732)
 * User has already entered child gender/name during onboarding
-* Until user enters baby birth data, notify him to enter it on the home screen. Ignore text on the mockup, use this one: 
-   - "Unesite podatke o rođenju deteta da biste imali uvid u sadržaje i funkcionalnosti aplikacije prilagođene uzrastu.”
-   - Enter data on child birth to benefit from the age specific content and app functionalities.
+* Until user enters baby birth data, notify him to enter it on the home screen until he enters it.
+   - Ignore text of the message on the mockup, use:
+       - Unesite podatke o rođenju deteta da biste imali uvid u sadržaje i funkcionalnosti aplikacije prilagođene uzrastu.
+       - Enter data on child birth to benefit from the age specific content and app functionalities.
+    - Ignore name of the button on the mockup, use:
+       - Dodajte podatke o rođenju deteta
+       - Enter data on child birth
 If user hasn’t entered baby birth data till 24th day from baby’s birth, show from 25th till 40th day:
    - ”Podaci o merama deteta nisu ažurirani" (ignore text on mockup) 
    - Button "Ažurirajte podatke o merama deteta”
