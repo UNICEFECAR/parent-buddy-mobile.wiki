@@ -19,6 +19,7 @@
     - Ignore name of the button on the mockup, use:
        - Dodajte podatke o rođenju deteta
        - Enter data on child birth
+    - User can unhide this message and button anytime when he clicks "Unhide".
 * If date birth is entered and no measurements given it looks like [this](https://invis.io/GBUJ3D6CV3E#/420169349_Rast_Bebe_-_Pocetno_Stanje)
     - Card: Info about that period
     - Card: Enter measurements
