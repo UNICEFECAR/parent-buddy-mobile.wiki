@@ -12,6 +12,7 @@
     - Ignore name of the button on the mockup, use:
        - Dodajte podatke o rođenju deteta
        - Enter data on child birth
+    - User can unhide this message and button anytime when he clicks "Unhide". 
 *  Show development cards for all periods
     - Periods are hard coded [here](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit#gid=0)
     - Development period has title ([Column B in the Sheet Razvoj deteta srpski](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit?usp=sharing) and subtitle ([Column C in the Sheet Razvoj deteta srpski of this document](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit?usp=sharing)
