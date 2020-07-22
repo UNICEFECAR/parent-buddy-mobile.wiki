@@ -22,3 +22,4 @@
     - [Two and more children](https://github.com/byteout/halo-beba/wiki/Two-and-more-children)
     - [App analytics](https://github.com/byteout/halo-beba/wiki/App-Analytics)
     - [Settings](https://github.com/byteout/halo-beba/wiki/Settings)
+    - [Terms and conditions, Privacy Policy](https://github.com/byteout/halo-beba/wiki/Terms-and-Conditions,-Privacy-Policy) 
