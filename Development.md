@@ -4,17 +4,23 @@
 
 ## Main development screen: No birthday is entered
 
-- No mockup for this scenario. 
-- Show development cards for all periods
+* No mockup for this scenario. 
+* If date birth is NOT entered, show same message as on [home screen](https://invis.io/GBUJ3D6CV3E#/390238732_Home_Stranica_-_Prvi_Bebini_Podaci) to enter it. 
+   - Ignore text of the message on the mockup, use:
+       - Unesite podatke o rođenju deteta da biste imali uvid u sadržaje i funkcionalnosti aplikacije prilagođene uzrastu.
+       - Enter data on child birth to benefit from the age specific content and app functionalities.
+    - Ignore name of the button on the mockup, use:
+       - Dodajte podatke o rođenju deteta
+       - Enter data on child birth
+*  Show development cards for all periods
     - Periods are hard coded [here](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit#gid=0)
     - Development period has title ([Column B in the Sheet Razvoj deteta srpski](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit?usp=sharing) and subtitle ([Column C in the Sheet Razvoj deteta srpski of this document](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit?usp=sharing)
     - title and subtitle are hardcoded
-- Development period has description ([Column D in the Sheet Razvoj deteta srpski](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit?usp=sharing) 
+*  Development period has description ([Column D in the Sheet Razvoj deteta srpski](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit?usp=sharing) 
    - description is hardcoded
-
-    - All periods have no exclamation or check mark next to them like at the last card (7-9 months) at this [mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/397935205)
-- Button "Popunite upitnik" is not shown
-- Button "Vise o ovom razvojnom periodu" is shown
+*  All periods have no exclamation or check mark next to them like at the last card (7-9 months) at this [mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/397935205)
+* Button "Popunite upitnik" is not shown
+*  Button "Vise o ovom razvojnom periodu" is shown
     - It opens a hard coded article id
     - There are two id for both genders
 
