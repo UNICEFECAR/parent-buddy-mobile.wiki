@@ -1,10 +1,12 @@
 ## Baby's birth data
 [Mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390238732)
 * User has already entered child gender/name during onboarding
-* Until user enters baby birth data, notify him to enter it on the home screen. Ignore text on the mockup, use this one: "Unesite podatke sa bebinog rođenja da biste videli tekstove koji su prilagođeni vašoj bebi”
+* Until user enters baby birth data, notify him to enter it on the home screen. Ignore text on the mockup, use this one: 
+   - "Unesite podatke o rođenju deteta da biste imali uvid u sadržaje i funkcionalnosti aplikacije prilagođene uzrastu.”
+   - Enter data on child birth to benefit from the age specific content and app functionalities.
 If user hasn’t entered baby birth data till 24th day from baby’s birth, show from 25th till 40th day:
-- ”Podaci o merama deteta nisu ažurirani" (ignore text on mockup) 
-- Button "Ažurirajte podatke o merama deteta”
+   - ”Podaci o merama deteta nisu ažurirani" (ignore text on mockup) 
+   - Button "Ažurirajte podatke o merama deteta”
 * If user has entered baby birth data in the meanwhile (between 25 and 40 days) for the period 0-30 days (column B), change message ”Podaci o merama deteta nisu ažurirani” to ”Podaci o merama deteta su ažurirani” and don’t show button "Ažurirajte podatke o merama deteta”
 * If user still hasn't entered measurements for the period 0-30 days on 41st day stop showing homemessage and show "Podaci o merenju nisu uneti" at main Health Checkup screen [main Health Checkup screen](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/417519069) in Redovan lekarski pregled card of this age period. 
 
