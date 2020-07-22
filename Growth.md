@@ -12,8 +12,14 @@
 
 ## Main growth screen: If user has not entered any growth measurements
 
-- If date birth is NOT entered, show same notification as on [home screen](https://invis.io/GBUJ3D6CV3E#/390238732_Home_Stranica_-_Prvi_Bebini_Podaci) to enter it
-- If date birth is entered and no measurements given it looks like [this](https://invis.io/GBUJ3D6CV3E#/420169349_Rast_Bebe_-_Pocetno_Stanje)
+* If date birth is NOT entered, show same message as on [home screen](https://invis.io/GBUJ3D6CV3E#/390238732_Home_Stranica_-_Prvi_Bebini_Podaci) to enter it. 
+   - Ignore text of the message on the mockup, use:
+       - Unesite podatke o rođenju deteta da biste imali uvid u sadržaje i funkcionalnosti aplikacije prilagođene uzrastu.
+       - Enter data on child birth to benefit from the age specific content and app functionalities.
+    - Ignore name of the button on the mockup, use:
+       - Dodajte podatke o rođenju deteta
+       - Enter data on child birth
+* If date birth is entered and no measurements given it looks like [this](https://invis.io/GBUJ3D6CV3E#/420169349_Rast_Bebe_-_Pocetno_Stanje)
     - Card: Info about that period
     - Card: Enter measurements
 
