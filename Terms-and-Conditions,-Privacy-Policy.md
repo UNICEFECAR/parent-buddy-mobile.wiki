@@ -6,6 +6,7 @@
    - I have read, I understand and accept Terms and Conditions of the application **(mandatory)**
    - I have read, I understand and accept the _Privacy Policy_ of the application **(mandatory and linked to screen Privacy Policy)**
    - I accept that the anonymized data on my use of the app will be used to inform improvements of the app **(not mandatory)**
+* Do not show these checkboxes if user goes to this screen from About us screen
 
 ## Privacy Policy
 No mockup
