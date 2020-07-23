@@ -6,7 +6,7 @@ IS NOT CONFIRMED YET
 
 
 ## Homemessage
-* Show “U ovom vremenskom periodu dete prima…vakcinu” during the period indicated in column F. List all vaccinations from the list for this period.
+* Show “U ovom vremenskom periodu dete prima…vakcinu” during the period indicated in column F. List all vaccinations from the list for this period indicated in the column C.
 * If homemessage has one vaccination, when user checks box of this vaccination either on Redovni lekarski pregled or Vanredni lekarski pregled or Podaci sa vakcinacije, the home message disappears. 
 * If homemessage has more than one vaccination, when user checks box of one of the vaccinations either on Redovni lekarski pregled or Vanredni lekarski pregled or Podaci sa vakcinacije, the home message disappears, erase this vaccination from the list and leave others untill they are checked.
 * Do we show "Podaci o vakcinacijama su ažurirani" and when?
