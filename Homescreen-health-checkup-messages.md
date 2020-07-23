@@ -22,7 +22,7 @@ https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390238953
 
 ## Enter data after a health checkup 
 
-* From and till when ??? the home message "Imali ste zakazan pregled u (dan pregleda)(datum pregleda)(vreme pregleda). Ukoliko ste bili na pregledu, upišite podatke"  https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390238958
+* Starting from the day of health checkup and during the following 10 days show the home message "Imali ste zakazan pregled u (dan pregleda)(datum pregleda)(vreme pregleda). Ukoliko ste bili na pregledu, upišite podatke"  https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390238958
     - Button "Upišite podatke sa pregleda" leads to [Redovni lekarski pregled](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239437) for the current age period indicated in column A of [this file](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
     - "Dodajte novi podsetnik ako je pregled pomeren" leads to [Health Check-up reminder screen for Redovni pregled](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239453) for the current age period indicated in column A of [this file](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing) 
 * When user enters data change message to "Podaci o pregledima su ažurirani"
