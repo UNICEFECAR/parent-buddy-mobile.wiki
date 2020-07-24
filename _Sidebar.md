@@ -18,7 +18,6 @@
     - [Health check-ups](https://github.com/byteout/halo-beba/wiki/Health-check-ups) 
     - [Vaccinations](https://github.com/byteout/halo-beba/wiki/Vaccinations)
 - [Polls](https://github.com/byteout/halo-beba/wiki/Polls)
-- [App improvement poll](https://github.com/byteout/halo-beba/wiki/App-improvement-poll)
 - Other
     - [About Us](https://github.com/byteout/halo-beba/wiki/About-Us)
     - [Two and more children](https://github.com/byteout/halo-beba/wiki/Two-and-more-children)
