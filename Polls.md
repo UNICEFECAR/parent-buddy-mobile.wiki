@@ -1,5 +1,6 @@
 [Mockup 1](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239668)
-[Mock up 2](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239674)
+[Mockup 2](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239674)
+[Mock up 3](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239596_Unapre-enje_Aplikacije_-_1) 
 
 When we gave estimate for this feature, we planned it like this:
 1. Unicef will use Drupal to create polls
