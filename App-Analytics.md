@@ -20,7 +20,7 @@
     - When user searches for a search term
 - Unicef will additionally extract from Google report:
     - number of users who uninstalled the app
-    - Frequency of use - # of users  who use the app at least once per week,  once per month
+    - frequency of use - # of users  who use the app at least once per week,  once per month
     - number of users who participated in surveys or provided feedback
 
 ## ONLY IF USER AGREES
