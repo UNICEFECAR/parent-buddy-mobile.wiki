@@ -11,7 +11,7 @@
 ## Poll entity in CMS should have these fields:
 * Title of the poll
 * Mobile app homemessage text
-* Questions
+* Questions (Do not limit number of questions but put a Note "3 questions is an optimal number for a survey but you can add more questions if needed"
 * Explanation of the question (like "Izaberite jedan ili više odgovora" on [mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239676))
 * Answers which are available in one of these forms:
     - Yes, No ([mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239670))
