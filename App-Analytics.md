@@ -1,7 +1,7 @@
 ## GENERAL CUSTOM EVENTS
 - userHasRegistered - # of users registered
     - When user used CMS to register account
-    - Byteout will send an event to Google when each registration happens. Then Unicef will collect number of registered users from Google report. The same logics applies to all numbers in this Wiki marked with #
+    - Byteout will send an event to Google when each registration happens. Then Unicef will collect number of registered users from Google report. **The same logics applies to all numbers in this Wiki marked with #**
 - userHasLoggedIn- # of log ins
     - When user has logged in with any method
 - appHasOpened - # of repeated visits to the app 
@@ -18,10 +18,12 @@
     - do not log click on Growth and/or Development and/or Health Check-ups and/or Vaccinations if user clicks on them but hasn't choose to follow them
 - logSearch - # of searches – Unicef will extract frequent words searched for from Google report
     - When user searches for a search term
+- logSurveySubmit
+    - When user clicks Submit in survey - # number of users who participated in surveys or provided feedback, parents' gender, their child's age and gender
 - Unicef will additionally extract from Google report:
     - number of users who uninstalled the app
     - frequency of use - # of users  who use the app at least once per week,  once per month
-    - number of users who participated in surveys or provided feedback
+  
 
 ## ONLY IF USER AGREES
 App should collects the following data if a user agrees to share his data in Terms and Conditions.
