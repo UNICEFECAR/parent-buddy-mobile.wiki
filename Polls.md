@@ -10,7 +10,7 @@ When we gave estimate for this feature, we planned it like this:
 * Povratne informacije o aplikaciji [Mockup 2](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239674)
 * Anketa o poboljsanju aplikacije [Mockup 3](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239596_Unapre-enje_Aplikacije_-_1) 
 
-## There will be more polls than that:
+## There will be more polls than that like:
 * Anketa o iskustvu u porodilištu i sa patronažnom službom. Show homessage "Kakvo je vaše iskustvu u porodilištu i sa patronažnom službom?" and button "Popunite kratku anketu" when child is 30 days old to ???
 
 ## Polls homemessages
