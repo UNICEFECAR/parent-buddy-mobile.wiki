@@ -6,7 +6,7 @@
 
 ## There are two types of design:
 * Anketa o poboljsanju aplikacije [Mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239596_Unapre-enje_Aplikacije_-_1) 
-* All other polls created in CMS should have this design: [Mockup 1] (https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239668) and [Mockup 2](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239674)
+* All other polls created in CMS should have this design: [Mockup 1](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239668) and [Mockup 2](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239674)
 
 ## Poll entity in CMS should have these fields:
 * Title of the poll
@@ -24,4 +24,4 @@
 
 ## Mobile app
 * All polls except Anketa o poboljsanju aplikacije are available only through homemessages. Anketa o poboljsanju aplikacije is available through About us screen ([mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239595))
-* Show homemessage indicated in the CMS field "Homemessage text" and button "Popunite kratku anketu" according to the predefined tags during 15 days.
+* Show homemessage indicated in the CMS field "Homemessage text" and button "Popunite kratku anketu" according to the predefined tags and during 15 days.
