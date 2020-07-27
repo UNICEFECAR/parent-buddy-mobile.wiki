@@ -19,7 +19,7 @@
 - logSearch - # of searches – Unicef will extract frequent words searched for from Google report
     - When user searches for a search term
 - logSurveySubmit
-    - When user clicks Submit in survey - # number of users who participated in surveys or provided feedback, parents' gender, their child's age and gender
+    - When user clicks Submit in survey - # number of users who participated in surveys or provided feedback, their gender, their child's age and gender
 - Unicef will additionally extract from Google report:
     - number of users who uninstalled the app
     - frequency of use - # of users  who use the app at least once per week,  once per month
