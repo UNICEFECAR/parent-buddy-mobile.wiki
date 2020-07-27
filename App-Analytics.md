@@ -1,7 +1,7 @@
 ## GENERAL CUSTOM EVENTS
 - userHasRegistered - # of users registered
     - When user used CMS to register account
-    - **Byteout will send an event to Google when each registration happens. Then Unicef will collect number of registered users from Google report and other related information (gender, age, location). The same logics applies to all numbers in this Wiki marked with #**
+    - **Byteout will send an event to Google when each registration happens. Then Unicef will collect number of registered users from Google report and other related information (gender, age, location). The same logics applies to all required data in this Wiki marked with #**
 - userHasLoggedIn- # of log ins
     - When user has logged in with any method
 - appHasOpened - # of repeated visits to the app 
