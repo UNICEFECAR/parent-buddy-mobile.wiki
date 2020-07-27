@@ -12,12 +12,14 @@
 * Title of the poll
 * Mobile app homemessage text
 * Questions
-* Explanation of the question (like "Izaberite jedan ili više odgovora on [mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239676))
+* Explanation of the question (like "Izaberite jedan ili više odgovora" on [mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239676))
 * Answers which are available in one of these forms:
-    - Yes, No, Comment (Not mandatory) ([mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239670))
+    - Yes, No ([mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239670))
     - Multiple choice ([mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239676))
     - Scale to choose time or some other data ([mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239672))
     - Empty text field ([mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239678))
+    - All forms should have field "Comment (Not mandatory)"
+* Additional explanation next to Submit button (like "Vaše anonimne odgovore koristimo da unapredimo kvalitet aplikacije" on [mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239678)
 * Predefined tags
     - Child age (the same as they are in the CMS right now)
     - New tag "1 month after app install" (???)
