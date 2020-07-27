@@ -1,21 +1,28 @@
 ## GENERAL CUSTOM EVENTS
-- userHasRegistered
+- userHasRegistered - # of users registered
     - When user used CMS to register account
-- userHasLoggedIn
+    - Byteout will send an event to Google when each registration happens. Then Unicef will collect number of registered users from Google report. The same logics applies to all numbers in this Wiki marked with #
+- userHasLoggedIn- # of log ins
     - When user has logged in with any method
-- appHasOpened
+- appHasOpened - # of repeated visits to the app - # of articles opened
     - When user opens previously closed app
 - articleHasOpened
     - When user opens an article
-    - Payload should have categoryName
-- faqHasOpened
+    - Payload should have categoryName/ID/date when opened (so that Unicef can monitor uptake through time)
+- faqHasOpened - # of FAQ opened
     - When user opens FAQ accordion item
-    - Payload should have categoryName
+    - Payload should have categoryName/ID
 - mainMenuItemClick
     - When user clicks one of the items in the drawer menu
     - Payload should have menu item name (Growth, Development, ...)
-- logSearch
+    - do not log click on Growth and/or Development and/or Health Check-ups and/or Vaccinations if user clicks on them but hasn't choose to follow them
+- logSearch - # of searches – Unicef will extract frequent words searched for from Google report
     - When user searches for a search term
+- Unicef will additionally extract from Google report:
+    - # of user who uninstalled the app
+    - Frequency of use - # of users  who use the app at least once per week,  once per month
+    - We still don’t have “surveys” but I assume that we will need # users who participated in surveys or provided feedback
+
 ## ONLY IF USER AGREES
 App should collects the following data if a user agrees to share his data in Terms and Conditions.
 - onChildAgeSave
