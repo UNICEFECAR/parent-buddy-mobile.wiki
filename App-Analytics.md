@@ -4,10 +4,10 @@
     - Byteout will send an event to Google when each registration happens. Then Unicef will collect number of registered users from Google report. The same logics applies to all numbers in this Wiki marked with #
 - userHasLoggedIn- # of log ins
     - When user has logged in with any method
-- appHasOpened - # of repeated visits to the app - # of articles opened
+- appHasOpened - # of repeated visits to the app 
     - When user opens previously closed app
 - articleHasOpened
-    - When user opens an article
+    - When user opens an article - # of articles opened
     - Payload should have categoryName/ID/date when opened (so that Unicef can monitor uptake through time)
 - faqHasOpened - # of FAQ opened
     - When user opens FAQ accordion item
