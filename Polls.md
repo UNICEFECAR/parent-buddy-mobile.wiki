@@ -22,7 +22,7 @@
 * Additional explanation next to Submit button (like "Vaše anonimne odgovore koristimo da unapredimo kvalitet aplikacije" on [mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239678)
 * Predefined tags
     - Child age (the same as they are in the CMS right now)
-    - New tag "1 month after app install" (???)
+    - New tag "1 month after 1st login"
     - New tags will be added for future polls
 
 ## Mobile app
