@@ -21,7 +21,7 @@
 - Unicef will additionally extract from Google report:
     - number of users who uninstalled the app
     - Frequency of use - # of users  who use the app at least once per week,  once per month
-    - We still don’t have “surveys” but I assume that we will need # users who participated in surveys or provided feedback
+    - number of users who participated in surveys or provided feedback
 
 ## ONLY IF USER AGREES
 App should collects the following data if a user agrees to share his data in Terms and Conditions.
