@@ -9,8 +9,7 @@
 * All other polls created in CMS should have this design: [Mockup 1](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239668) and [Mockup 2](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239674)
 
 ## Poll entity in CMS should have these fields:
-* Title of the poll
-* Mobile app homemessage text
+* Title of the poll which will be shown as a homemessage like "Kakvo je vaše roditeljsko iskustvo?" ([mockup])(https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239669) 
 * Questions (Do not limit number of questions but put a Note "3 questions is an optimal number for a survey but you can add more questions if needed"
 * Explanation of the question (like "Izaberite jedan ili više odgovora" on [mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239676))
 * Answers which are available in one of these forms:
