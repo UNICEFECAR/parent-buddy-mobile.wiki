@@ -10,8 +10,9 @@
 
 ## Poll entity in CMS should have these fields:
 * Title of the poll
-* Homemessage text
+* Mobile app homemessage text
 * Questions
+* Explanation of the question (like "Izaberite jedan ili više odgovora on [mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239676))
 * Answers which are available in one of these forms:
     - Yes, No, Comment (Not mandatory) ([mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239670))
     - Multiple choice ([mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239676))
