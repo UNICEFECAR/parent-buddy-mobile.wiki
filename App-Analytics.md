@@ -19,7 +19,7 @@
 - logSearch - # of searches – Unicef will extract frequent words searched for from Google report
     - When user searches for a search term
 - Unicef will additionally extract from Google report:
-    - # of user who uninstalled the app
+    - number of users who uninstalled the app
     - Frequency of use - # of users  who use the app at least once per week,  once per month
     - We still don’t have “surveys” but I assume that we will need # users who participated in surveys or provided feedback
 
