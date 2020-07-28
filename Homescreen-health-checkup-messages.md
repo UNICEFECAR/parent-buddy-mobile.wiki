@@ -7,13 +7,13 @@ IS NOT CONFIRMED YET
 ## Plan visit to a doctor:
 
 * Show “Planirajte posetu doktoru u ovom mesecu” and button “Dodajte podsetnik za pregled” during the period indicated in column G  
-* When user enters data in [Health Check-up reminder screen for Redovni pregled](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239453) for the current age period indicated in column H or enters data in [Redovni lekarski pregled](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239437) for the current age period indicated in column H, the home message disappears.
+* When user enters data in [Health Check-up reminder screen for Redovan preventivni pregled](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239453) for the current age period indicated in column H or enters data in [Redovan preventivni pregled](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239437) for the current age period indicated in column H, the home message disappears.
 
 ## Checkup reminder
 
-* When user clicks on "Dodajte podsetnik za pregled" it leads him to the screen Podsetnik za redovni lekarski pregled ([mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239453)) 
+* When user clicks on "Dodajte podsetnik za pregled" it leads him to the screen Podsetnik za redovan preventivni pregled ([mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239453)) 
 
-* When user has entered the checkup data in the screen Podsetnik za redovni lekarski pregled, [this screen](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390238953) is shown. 
+* When user has entered the checkup data in the screen Podsetnik za redovan preventivni pregled, [this screen](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390238953) is shown. 
 
 * Home message "U (dan pregleda)(datum pregleda)(vreme pregleda) imate zakazan pregled" ([mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390238953) is shown from the moment user has entered the data about the health checkup **till the day** of the health checkup. 
 
@@ -26,6 +26,6 @@ IS NOT CONFIRMED YET
 ## Enter data after a health checkup 
 
 * Starting from the day of health checkup and during the following 10 days show the home message "Imali ste zakazan pregled u (dan pregleda)(datum pregleda)(vreme pregleda). Ukoliko ste bili na pregledu, upišite podatke"  https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390238958
-    - Button "Upišite podatke sa pregleda" leads to [Redovni lekarski pregled](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239437) for the current age period indicated in column H 
-    - "Dodajte novi podsetnik ako je pregled pomeren" leads to [Health Check-up reminder screen for Redovni pregled](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239453) for the current age period indicated in column H
+    - Button "Upišite podatke sa pregleda" leads to [Redovan preventivni pregled](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239437) for the current age period indicated in column H 
+    - "Dodajte novi podsetnik ako je pregled pomeren" leads to [Health Check-up reminder screen for Redovan preventivni pregled](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239453) for the current age period indicated in column H
 
