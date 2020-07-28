@@ -23,7 +23,7 @@
     - Child age (the same as they are in the CMS right now)
     - New tag which will indicate that a poll should be shown 1 month after 1st click on mobile app icon on a user's phone
 
-## Check possibility to add export of survey results to Excel  
+## Check possibility to add export of polls results to Excel  
 
 ## Mobile app
 * All polls except Anketa o poboljsanju aplikacije are available only through homemessages. Anketa o poboljsanju aplikacije is available through About us screen ([mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239595))
