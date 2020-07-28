@@ -1,5 +1,9 @@
 IS NOT CONFIRMED YET 
 
+## Resources
+* Interpretation texts in Serbian:  sheet Lekarski pregledi in [online doc](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
+* Interpretation texts in English: sheet Health Check-ups - English in [online doc](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
+
 ## Plan visit to a doctor:
 
 * Show “Planirajte posetu doktoru u ovom mesecu” and button “Dodajte podsetnik za pregled” during the period indicated in column G of [this file](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)  
