@@ -49,7 +49,7 @@ When user clicks "Upišite podatke sa pregleda" it leads him to this screen:
 https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239435
 * All fields except doctor's advice/comment are mandatory
 * If user clicks "Da" for "Da li je dete izmereno" additional text boxes "Težina, g", "Visina, cm" are displayed as shown on [this mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/417451991)
-* If user clicks "Da" for "Da li je dete primilo vakcinu?" check boxes on vaccinations are displayed. Each period has its own vaccinations indicated in column D. Each vaccination check box has accordion. When you click on accordion you see "Vise o vakcini i bolestima od kojih stiti" with the link to hardcoded article which ID is indicated in column D. 
+* If user clicks "Da" for "Da li je dete primilo vakcinu?" check boxes on vaccinations are displayed. Each period has its own vaccinations indicated in column D. Each vaccination check box has accordion. When you click on accordion you see "Vise o vakcini i bolestima od kojih stiti" with the link to hardcoded article which ID is indicated in column E. 
 * Check boxes consist of vaccinations a baby hasn't received  in the previous periods "Vakcine iz prethodnog perioda" and vaccinations for the current age period "Vakcine planirane u ...periodu". If user checks vaccinations here it should be reflected in Vaccination functionality and vice versa. 
 
 When user clicks "Dodajte podsetnik za pregled" it leads him to this screen:
