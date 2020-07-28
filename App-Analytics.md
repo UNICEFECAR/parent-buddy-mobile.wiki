@@ -18,6 +18,7 @@
     - do not log click on Growth and/or Development and/or Health Check-ups and/or Vaccinations if user clicks on them but hasn't choose to follow them
 - logSearch - # of searches – Unicef will extract frequent words searched for from Google report
     - When user searches for a search term
+    - log Search Query, unique anonymous User ID and timestamp in one record
 - logSurveySubmit
     - When user clicks Submit in survey - # number of users who participated in surveys or provided feedback, their gender, their child's age and gender
     - Payload should have survey name/ID/date when submitted
