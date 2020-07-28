@@ -30,7 +30,7 @@
   
 ## Main Health checkups screen: Birthday is entered 
 [Mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/417519069) 
-* Show all age periods as indicated in the file with Interpretation texts
+* Show all age periods as indicated in the file with Interpretation texts. The duration of each period is indicated in column H.
 * All data collected from previous regular and additional health check-ups (date of check-up, vaccinations, weight and height, doctor's advice/comment) is reflected at this screen 
     - Ignore text on mockup, show "Dete je primilo vakcine:"
 *  At this mock-up child is 17-24 months old. All health check-ups for the previous age periods should be shown marked with green checkmark as on the mockup of this screen if user has filled in mandatory fields in the health [check-up screen](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239437). He can say "yes" or "no" and it will mean that mandatory field has been filled in.
