@@ -6,7 +6,7 @@ IS NOT CONFIRMED YET
 
 
 ## Homemessage
-* Show “U ovom vremenskom periodu dete prima…vakcinu” during the period indicated in column F. List all vaccinations from the list for this period indicated in the column C.
+* Show “U ovom vremenskom periodu dete prima…vakcinu” during the period indicated in column F. List all vaccinations from the list for this period indicated in the column C. The duration of each age period are indicated in column E.
 * If homemessage has one vaccination, when user checks box of this vaccination either on Redovni lekarski pregled or Vanredni lekarski pregled or Podaci sa vakcinacije, change message “U ovom vremenskom periodu dete prima…vakcinu” to "(Child's name) je primio(la) sve vakcine koje treba za svoj uzrast". Show his message as indicated in column F.
 * If homemessage has more than one vaccination, when user checks box of one of the vaccinations either on Redovni lekarski pregled or Vanredni lekarski pregled or Podaci sa vakcinacije, the home message disappears, erase this vaccination from the list and leave others untill they are checked.
 * If homemessage has more than one vaccination, when user checks all boxes of vaccinations for the current age period either on Redovni lekarski pregled or Vanredni lekarski pregled or Podaci sa vakcinacije, change message “U ovom vremenskom periodu dete prima…vakcinu” to "(Child's name) je primio(la) sve vakcine koje treba za svoj uzrast". Show his message as indicated in column F.
