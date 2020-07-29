@@ -28,4 +28,5 @@ IS NOT CONFIRMED YET
 * Starting from the day of health checkup and during the following 10 days show the home message "Imali ste zakazan pregled u (dan pregleda)(datum pregleda)(vreme pregleda). Ukoliko ste bili na pregledu, upišite podatke"  https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390238958
     - Button "Upišite podatke sa pregleda" leads to [Redovan preventivni pregled](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239437) for the current age period indicated in column H 
     - "Dodajte novi podsetnik ako je pregled pomeren" leads to [Health Check-up reminder screen for Redovan preventivni pregled](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239453) for the current age period indicated in column H
+    - If user enters data for this health checkup either from home screen or from Health checkups functionality, stop showing this message.
 
