@@ -38,8 +38,8 @@
 *  At this mock-up child is 17-24 months old. All health check-ups for the previous age periods should be shown marked with green checkmark as on the mockup of this screen if user has filled in mandatory fields in the health [check-up screen](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239437). He can say "yes" or "no" and it will mean that mandatory field has been filled in.
 * If he said "yes" but hasn't entered required data in additional text boxes "Težina, g", "Visina, cm" and/or check boxes on vaccinations, when he clicks "Save" he has no ability to change these fields in the future. Such health check-up cards should be marked with blue exclamation mark as shown on the mockup. 
 * All future periods should have no mark next to them
-* When user clicks on "Vise o pregledima u ovom periodu", show  hardcoded article which ID is indicated in column F. The relevant article should be shown only in accordance with child age tag.  
-* User can not change data in previous age periods, but user can read hardcoded articles for all age periods.
+* When user clicks on "Vise o pregledima u ovom periodu", show  hardcoded article which ID is indicated in column F.   
+* User can not change data in previous and future age periods, but user can read hardcoded articles for all age periods.
 
 ## There are two types of check-ups: regular (redovni) and additional (vanredni)
    - Current age has two cards for user to fill in: regular and additional check-up. Both cards are active only during current age period. 
