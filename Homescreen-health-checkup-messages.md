@@ -1,4 +1,3 @@
-IS NOT CONFIRMED YET 
 
 ## Resources
 * Interpretation texts in Serbian:  sheet Lekarski pregledi in [online doc](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
