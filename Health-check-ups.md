@@ -17,9 +17,10 @@
        - Dodajte podatke o rođenju deteta
        - Enter data on child birth
     - User can unhide this message and button anytime when he clicks "Unhide". 
-* Show all age periods as indicated in the file with Interpretation texts
+* Show all age periods as indicated in the file with Interpretation texts. 
     - Title is indicated in column B
     - Subtitle is indicated in column C
+    - The duration of each period is indicated in column H
 * All age periods cards have no mark next to them
 * All age periods cards have these texts:
    - Podaci o vakcini nisu uneti
