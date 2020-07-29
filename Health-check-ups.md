@@ -25,7 +25,7 @@
    - Podaci o vakcini nisu uneti
    - Podaci o merenju nisu uneti 
 * When user clicks on "Vise o pregledima u ovom periodu", show  hardcoded article which ID is indicated in column F. The relevant article should be shown only in accordance with child age tag 
-* User can not change data in previous age periods, but user can read hardcoded articles for all age periods
+* User can not change data in age periods, but user can read hardcoded articles for all age periods
 * Do not show buttons "Upišite podatke sa pregleda" and "Dodajte podsetnik za pregled" 
   
 ## Main Health checkups screen: Birthday is entered 
