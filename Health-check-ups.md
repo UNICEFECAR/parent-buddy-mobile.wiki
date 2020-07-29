@@ -42,7 +42,7 @@
 ## There are two types of check-ups: regular (redovni) and additional (vanredni)
    - Current age has two cards for user to fill in: regular and additional check-up. Both cards are active only during current age period. 
    - There is only **one **regular check-up during one age period. It should be named "Sledeći redovan preventivni pregled"
-   - There can be unlimited number of additional check-ups named "Vanredni lekarski pregled". That is why this card should be always available. If user fills it in, another card appears.
+   - There can be unlimited number of additional check-ups named "Vanredni lekarski pregled". That is why this card should be always available during the current age period. If user fills it in, another card appears.
 
 ## **Card "Sledeci redovan preventivni pregled"**
 When user clicks "Upišite podatke sa pregleda" it leads him to this screen:
