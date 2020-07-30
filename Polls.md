@@ -20,8 +20,8 @@
     - All forms should have field "Comment (Not mandatory)"
 * Additional explanation next to Submit button (like "Vaše anonimne odgovore koristimo da unapredimo kvalitet aplikacije" on [mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239678)
 * Date when polls should be shown in the mobile app will be identified by:
-    - Child age (the same as they are in the CMS right now)
-    - New tag which will indicate that a poll should be shown 1 month after 1st click on mobile app icon on a user's phone
+    - Date when they are added in CMS
+    - Child age tag (the same as they are in the CMS right now)
 
 ## Check possibility to add export of polls results to Excel  
 
