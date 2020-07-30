@@ -23,12 +23,12 @@
     - Date when they are added in CMS
     - Child age tag (the same as they are in the CMS right now)
 
-## Check possibility to add export of polls results to Excel  
+## Possibility to add export of polls results to Excel  
 
 ## Mobile app
 * All polls except Anketa o poboljsanju aplikacije are available only through homemessages. Anketa o poboljsanju aplikacije is available through About us screen ([mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239595))
 * Show homemessage indicated in the CMS field "Homemessage text" and button "Popunite kratku anketu" according to the predefined tags and during 15 days.
 
 ## Multilanguage support
-* Each country should have ability to translate polls to its language
+* Each country should have ability to translate polls to its language (is it necessary?)
 * Each country should have ability to create its own polls in its language
