@@ -24,3 +24,4 @@
     - [App analytics](https://github.com/byteout/halo-beba/wiki/App-Analytics)
     - [Settings](https://github.com/byteout/halo-beba/wiki/Settings)
     - [Terms and conditions, Privacy Policy](https://github.com/byteout/halo-beba/wiki/Terms-and-Conditions,-Privacy-Policy) 
+    - Choose language Choose country
