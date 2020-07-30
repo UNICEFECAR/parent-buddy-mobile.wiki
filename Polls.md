@@ -11,12 +11,12 @@
 ## Poll entity in CMS should have these fields:
 * Title of the poll which will be shown as a homemessage (like "Kakvo je vaše roditeljsko iskustvo?" on [mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239669))  
 * Questions (Do not limit number of questions but put a Note in CMS "3 questions is an optimal number for a survey but you can add more questions if needed"
-* Explanation of the question (like "Izaberite jedan ili više odgovora" on [mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239676))
+* Description of the question (like "Izaberite jedan ili više odgovora" on [mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239676))
 * Answers which are available in one of these forms:
     - Yes, No ([mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239670))
     - Multiple choice ([mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239676))
     - Scale to choose time or some other data ([mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239672))
-    - Empty text field ([mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239678))
+    - Empty textarea ([mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239678))
     - All forms should have field "Comment (Not mandatory)"
 * Additional explanation next to Submit button (like "Vaše anonimne odgovore koristimo da unapredimo kvalitet aplikacije" on [mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239678)
 * Date when polls should be shown in the mobile app will be identified by:
