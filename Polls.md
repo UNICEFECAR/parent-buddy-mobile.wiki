@@ -10,12 +10,14 @@
 
 ## Poll entity in CMS should have these fields:
 * Title of the poll which will be shown as a homemessage (like "Kakvo je vaše roditeljsko iskustvo?" on [mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239669))  
-* Questions (Do not limit number of questions but put a Note in CMS "3 questions is an optimal number for a survey but you can add more questions if needed"
+* Questions:
+   - All questions to be presented at one screen
+   - Do not limit number of questions but put a Note in CMS "3 questions is an optimal number for a survey but you can add more questions if needed"
 * Description of the question (like "Izaberite jedan ili više odgovora" on [mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239676))
 * Answers which are available in one of these forms:
     - Yes, No ([mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239670))
     - Multiple choice ([mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239676))
-    - Scale to choose time or some other data ([mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239672))
+    - Scale to choose time or some other data ([mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239672)). It will look slightly differently in accordance with available Drupal modules.
     - Empty textarea ([mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239678))
     - All forms should have field "Comment (Not mandatory)"
 * Additional explanation next to Submit button (like "Vaše anonimne odgovore koristimo da unapredimo kvalitet aplikacije" on [mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239678)
@@ -30,5 +32,5 @@
 * Show homemessage indicated in the CMS field "Homemessage text" and button "Popunite kratku anketu" according to the predefined tags and during 20 days.
 
 ## Multilanguage support
-* Each country should have ability to translate polls to its language (is it necessary?)
+* Each country should have ability to translate polls to its language (is it necessary? NOT CONFIRMED YET)
 * Each country should have ability to create its own polls in its language
