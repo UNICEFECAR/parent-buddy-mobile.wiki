@@ -32,5 +32,5 @@
 * Show homemessage indicated in the CMS field "Homemessage text" and button "Popunite kratku anketu" according to the predefined tags and during 20 days.
 
 ## Multilanguage support
-* Each country should have ability to translate polls to its language (is it necessary? NOT CONFIRMED YET)
 * Each country should have ability to create its own polls in its language
+* Each country should have ability to translate polls to its language (is it necessary? NOT CONFIRMED YET)
