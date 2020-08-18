@@ -10,6 +10,7 @@
 
 ## Poll entity in CMS should have these fields:
 * Title of the poll which will be shown as a homemessage (like "Kakvo je vaše roditeljsko iskustvo?" on [mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239669))  
+* Poll ID, creation date, and tags should be returned through API for polls
 * Questions:
    - All questions to be presented at one screen
    - Do not limit number of questions but put a Note in CMS "3 questions is an optimal number for a survey but you can add more questions if needed"
@@ -28,8 +29,9 @@
 ## Possibility to add export of polls results to Excel  
 
 ## Mobile app
-* All polls except Anketa o poboljsanju aplikacije are available only through homemessages. Anketa o poboljsanju aplikacije is available through About us screen ([mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239595))
+* All polls except Anketa o poboljsanju aplikacije are available only through homemessages. Anketa o poboljsanju aplikacije is available through About us screen ([mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239595)). This poll should have special tag so we can identify it.
 * Show home message indicated in the CMS field "Homemessage text" and button "Popunite kratku anketu" according to the child age predefined tags. Show message for 20 days after child enters some age, and don't show the message after the user has taken the poll.
+* If poll doesnt have the tag, show it immediatelly after its created, and 20 days after it was created. Hide the poll if user has taken it
 
 ## Multilanguage support
 * Each country should have ability to create its own polls in its language
