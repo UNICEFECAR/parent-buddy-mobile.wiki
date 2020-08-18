@@ -6,7 +6,7 @@
 
 ## There are two types of design:
 * Anketa o poboljsanju aplikacije [Mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239596_Unapre-enje_Aplikacije_-_1) 
-* All other polls created in CMS should have this design: [Mockup 1](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239668) and [Mockup 2](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239674)
+* All other polls created in CMS should have same design, but add numbering to the questions
 
 ## Poll entity in CMS should have these fields:
 * Title of the poll which will be shown as a homemessage (like "Kakvo je vaše roditeljsko iskustvo?" on [mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239669))  
