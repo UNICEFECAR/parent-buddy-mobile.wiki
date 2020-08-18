@@ -29,7 +29,7 @@
 
 ## Mobile app
 * All polls except Anketa o poboljsanju aplikacije are available only through homemessages. Anketa o poboljsanju aplikacije is available through About us screen ([mockup](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239595))
-* Show homemessage indicated in the CMS field "Homemessage text" and button "Popunite kratku anketu" according to the predefined tags and during 20 days.
+* Show home message indicated in the CMS field "Homemessage text" and button "Popunite kratku anketu" according to the child age predefined tags. Show message for 20 days after child enters some age, and don't show the message after the user has taken the poll.
 
 ## Multilanguage support
 * Each country should have ability to create its own polls in its language
