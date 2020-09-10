@@ -5,7 +5,7 @@
 
 
 ## Homemessage
-* Show “U ovom periodu (child's name) treba da primi ... vakcinu” during the period indicated in column F. List all vaccinations from the list for this period indicated in the column C. 
+* Show “U ovom periodu (child's name) treba da primi ... vakcinu” during the period indicated in column G. List all vaccinations from the list for this period indicated in the column C. 
 * If homemessage has one vaccination, when user checks box of this vaccination either on Redovan preventivni pregled or Vanredni lekarski pregled or Podaci sa vakcinacije, change message “U ovom periodu (child's name) treba da primi ... vakcinu” to "(Child's name) je primio(la) sve vakcine koje treba za svoj uzrast". Show "(Child's name) je primio(la) sve vakcine koje treba za svoj uzrast" during 10 days of each month of child's life till he enters next age period indicated in column E.
 * If homemessage has more than one vaccination, when user checks box of one of the vaccinations either on Redovan preventivni pregled or Vanredni lekarski pregled or Podaci sa vakcinacije, the home message disappears, erase this vaccination from the list and leave others until they are checked.
 * If homemessage has more than one vaccination, when user checks all boxes of vaccinations for the current age period either on Redovan preventivni pregled or Vanredni lekarski pregled or Podaci sa vakcinacije, change message “U ovom periodu (child's name) treba da primi ... vakcinu” to "(Child's name) je primio(la) sve vakcine koje treba za svoj uzrast". Show "(Child's name) je primio(la) sve vakcine koje treba za svoj uzrast" during 10 days of each month of child's life till he enters next age period indicated in column E.
