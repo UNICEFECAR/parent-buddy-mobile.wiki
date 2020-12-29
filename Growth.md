@@ -52,7 +52,7 @@
     - Data is different for child gender and age
     - Interpretation of columns is similar as for first chart
 - Card 5: Interpretation text for current "Height for age"
-    - Texts are taken from [here](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit#gid=1372613002)
+    - Texts are taken from [here](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit?usp=sharing)
         - For second chart use rows starting with "Vrednost dužine/visine deteta"
     - Texts are hard coded and localized
     - "Vise o rastu deteta" open article screen
