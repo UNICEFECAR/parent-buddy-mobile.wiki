@@ -2,11 +2,11 @@
 
 - Growth mockup screens start from [here](https://invis.io/GBUJ3D6CV3E#/390239334_Navigacija_-_Rast_Bebe)
 - [Introductory texts](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit?usp=sharing) (Tab-Uvodne napomene za rast srpski)
-- [Interpretation texts](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit#gid=1372613002)
+- [Interpretation texts](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit?usp=sharing)
 - [Growth chart data](https://docs.google.com/spreadsheets/d/1y5BX-e_wi4--daURWwYFIBNsIqiDre9ZESgwpnlB-J0/edit#gid=0)
     - Grey / orange data is created from this data
 
-## Home screen messages (CONFIRMED)
+## Home screen messages 
 
 [Homescreen measurement messages](https://github.com/byteout/halo-beba/wiki/Homescreen-measurement-messages-(Growth))
 
