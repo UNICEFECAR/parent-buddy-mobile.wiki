@@ -1,7 +1,7 @@
 
 ## Resources
-* Interpretation texts in Serbian:  sheet Imunizacija in [online doc](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
-* Interpretation texts in English: sheet Immunization - English in [online doc](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
+* Interpretation texts in Serbian:  sheet Imunizacija in [online doc](https://docs.google.com/spreadsheets/d/15QzCTuI2wub0gC2DXp3P5UyyydqLtMyvBKvOeZLc8So/edit?usp=sharing)
+* Interpretation texts in English: sheet Immunization - English in [online doc](https://docs.google.com/spreadsheets/d/15QzCTuI2wub0gC2DXp3P5UyyydqLtMyvBKvOeZLc8So/edit?usp=sharing)
 
 
 ## Homemessage
