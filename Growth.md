@@ -37,7 +37,7 @@
     - Grey are is created from lower line (SD4neg) and upper line (SD4)
     - Full screen chart has orange areas. Lower line (SD4neg-SD3neg), Upper line (SD3-SD4)
 - Card 3: Interpretation for current "Weight for height"
-    - Texts are taken from [here](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit#gid=1372613002)
+    - Texts are taken from [here](https://docs.google.com/spreadsheets/d/10s6Pz8SD1mGd0xY52ewa980c94g4UukWIy7lgJAonxI/edit?usp=sharing)
         - Column A contains data range for which message is shown
             - For first chart use rows starting with "Vrednost težine za dužinu/visinu deteta"
         - Column D contains text to show
