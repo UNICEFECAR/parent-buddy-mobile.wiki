@@ -1,7 +1,7 @@
 ## Resources
 * [Mock-ups](https://projects.invisionapp.com/share/GBUJ3D6CV3E#/screens/390239427)
-* Interpretation texts in Serbian:  sheet Lekarski pregledi in [online doc](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
-* Interpretation texts in English: sheet Health Checkups - English in [online doc](https://docs.google.com/spreadsheets/d/1qVufJjKML2Pk64Fz2-nxXXCfW59xlth-i8Q4IpBRi7Y/edit?usp=sharing)
+* Interpretation texts in Serbian:  sheet Lekarski pregledi in [online doc](https://docs.google.com/spreadsheets/d/15QzCTuI2wub0gC2DXp3P5UyyydqLtMyvBKvOeZLc8So/edit?usp=sharing)
+* Interpretation texts in English: sheet Health Checkups - English in [online doc](https://docs.google.com/spreadsheets/d/15QzCTuI2wub0gC2DXp3P5UyyydqLtMyvBKvOeZLc8So/edit?usp=sharing)
 
 ## Homescreen health checkup messages
 
