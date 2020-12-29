@@ -28,11 +28,11 @@
 
 - Looks like [this](https://invis.io/GBUJ3D6CV3E#/415705068_Rast_Bebe_-_Nakon_Druge_Godine) mockup
 - Card 1: Growth description for current period
-    - Texts are taken from [here](https://docs.google.com/spreadsheets/d/18Hhd6XCvu7_8TDp4zqyZbMQNE-JY3S8uPY-A-ULA6Zg/edit#gid=0)
+    - Texts are taken from [here](https://docs.google.com/spreadsheets/d/1xbQdRJ_178AZ6PMHkviJ1tLZ-dwyP_JRy3Kvafjn7jQ/edit?usp=sharing)
     - Texts are hard coded and localized
     - Which text is shown depends only on baby birth date
 - Card 2: Chart - Weight for height
-    - Chart data is taken from [here](https://docs.google.com/spreadsheets/d/1y5BX-e_wi4--daURWwYFIBNsIqiDre9ZESgwpnlB-J0/edit#gid=0)
+    - Chart data is taken from [here](https://docs.google.com/spreadsheets/d/1xbQdRJ_178AZ6PMHkviJ1tLZ-dwyP_JRy3Kvafjn7jQ/edit?usp=sharing)
     - Data is different for child gender and age
     - Grey are is created from lower line (SD4neg) and upper line (SD4)
     - Full screen chart has orange areas. Lower line (SD4neg-SD3neg), Upper line (SD3-SD4)
@@ -48,7 +48,7 @@
     - "Vise o rastu deteta" open article screen
         - ID of article is hard coded. Its taken from column D
 - Card 4: Chart - Height for age
-    - Chart data is taken from [here](https://docs.google.com/spreadsheets/d/1y5BX-e_wi4--daURWwYFIBNsIqiDre9ZESgwpnlB-J0/edit#gid=186025346)
+    - Chart data is taken from [here](https://docs.google.com/spreadsheets/d/1xbQdRJ_178AZ6PMHkviJ1tLZ-dwyP_JRy3Kvafjn7jQ/edit?usp=sharing)
     - Data is different for child gender and age
     - Interpretation of columns is similar as for first chart
 - Card 5: Interpretation text for current "Height for age"
